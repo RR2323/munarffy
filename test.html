@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тесты | InfoCourse</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ШАПКА - лого слева, меню справа -->
+        <header class="container">
+            <div class="header-content">
+                <span class="logo">InfoCourse</span>
+                <nav>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                        <li><a href="content.html"><i class="fas fa-book"></i> Учебник</a></li>
+                        <li class="active"><a href="test.html"><i class="fas fa-question-circle"></i> Тесты</a></li>
+                        <li><a href="practice.html"><i class="fas fa-pencil-alt"></i> Практика</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ЗАГОЛОВОК ТЕСТОВ -->
+        <section class="test-header">
+            <div class="container">
+                <h1><i class="fas fa-clipboard-check"></i> Проверьте свои знания</h1>
+                <p class="subtitle">Выберите тест по теме или пройдите итоговый тест по всему курсу. Все тесты с автоматической проверкой.</p>
+                
+                <div class="test-stats">
+                    <div class="stat">
+                        <i class="fas fa-question"></i>
+                        <span>55 вопросов</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>15-30 минут</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Мгновенный результат</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-redo"></i>
+                        <span>Без ограничений</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ВЫБОР ТЕСТА -->
+        <section class="test-selection">
+            <div class="container">
+                <h2 class="section-title">Выберите тест</h2>
+                <p class="section-subtitle">Начните с теста по конкретной теме или сразу проверьте все знания</p>
+                
+                <div class="test-cards">
+                    <!-- Тест по кодированию -->
+                    <div class="test-card" onclick="startTest('coding')">
+                        <div class="test-card-header coding">
+                            <div class="test-icon">
+                                <i class="fas fa-file-code"></i>
+                            </div>
+                            <div class="test-badge">10 вопросов</div>
+                        </div>
+                        <div class="test-card-body">
+                            <h3>Кодирование информации</h3>
+                            <p>Текст, изображения, звук. Формулы, мощность алфавита, глубина цвета, дискретизация.</p>
+                            <div class="test-details">
+                                <div class="detail">
+                                    <i class="fas fa-clock"></i>
+                                    <span>10-15 минут</span>
+                                </div>
+                                <div class="detail">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Средняя сложность</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="test-card-footer">
+                            <button class="btn btn-primary btn-block">Начать тест</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Тест по системам счисления -->
+                    <div class="test-card" onclick="startTest('systems')">
+                        <div class="test-card-header systems">
+                            <div class="test-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <div class="test-badge">12 вопросов</div>
+                        </div>
+                        <div class="test-card-body">
+                            <h3>Системы счисления</h3>
+                            <p>Двоичная, восьмеричная, шестнадцатеричная. Переводы, арифметика, дробные числа.</p>
+                            <div class="test-details">
+                                <div class="detail">
+                                    <i class="fas fa-clock"></i>
+                                    <span>15-20 минут</span>
+                                </div>
+                                <div class="detail">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Средняя сложность</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="test-card-footer">
+                            <button class="btn btn-primary btn-block">Начать тест</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Тест по логике -->
+                    <div class="test-card" onclick="startTest('logic')">
+                        <div class="test-card-header logic">
+                            <div class="test-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="test-badge">8 вопросов</div>
+                        </div>
+                        <div class="test-card-body">
+                            <h3>Математическая логика</h3>
+                            <p>Логические операции, таблицы истинности, законы логики, упрощение выражений.</p>
+                            <div class="test-details">
+                                <div class="detail">
+                                    <i class="fas fa-clock"></i>
+                                    <span>10-15 минут</span>
+                                </div>
+                                <div class="detail">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Высокая сложность</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="test-card-footer">
+                            <button class="btn btn-primary btn-block">Начать тест</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Итоговый тест -->
+                    <div class="test-card" onclick="startTest('final')">
+                        <div class="test-card-header final">
+                            <div class="test-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="test-badge">25 вопросов</div>
+                        </div>
+                        <div class="test-card-body">
+                            <h3>Итоговый тест</h3>
+                            <p>Все темы курса. Случайный набор вопросов из всех разделов. Проверка полных знаний.</p>
+                            <div class="test-details">
+                                <div class="detail">
+                                    <i class="fas fa-clock"></i>
+                                    <span>25-30 минут</span>
+                                </div>
+                                <div class="detail">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Высокая сложность</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="test-card-footer">
+                            <button class="btn btn-primary btn-block">Начать тест</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ИНТЕРФЕЙС ТЕСТИРОВАНИЯ (скрыт по умолчанию) -->
+        <section class="test-interface" id="testInterface" style="display: none;">
+            <div class="container">
+                <div class="test-header-bar">
+                    <div class="test-info">
+                        <h2 id="testTitle">Тест: Кодирование информации</h2>
+                        <div class="test-progress">
+                            <div class="progress-text">
+                                <span id="currentQuestion">1</span> из <span id="totalQuestions">10</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="test-timer" id="testTimer">
+                        <i class="fas fa-clock"></i>
+                        <span id="timerValue">15:00</span>
+                    </div>
+                </div>
+                
+                <div class="test-content">
+                    <div class="question-container" id="questionContainer">
+                        <!-- Вопросы будут загружаться сюда -->
+                    </div>
+                    
+                    <div class="test-controls">
+                        <button class="btn btn-secondary" onclick="prevQuestion()" id="prevBtn">
+                            <i class="fas fa-arrow-left"></i> Назад
+                        </button>
+                        
+                        <div class="question-counter">
+                            <span id="questionCounter">Вопрос 1 из 10</span>
+                        </div>
+                        
+                        <button class="btn btn-primary" onclick="nextQuestion()" id="nextBtn">
+                            Далее <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- РЕЗУЛЬТАТЫ ТЕСТА (скрыты по умолчанию) -->
+        <section class="test-results" id="testResults" style="display: none;">
+            <div class="container">
+                <div class="results-header">
+                    <h2><i class="fas fa-award"></i> Результаты теста</h2>
+                    <p id="testSubtitle">Тест: Кодирование информации</p>
+                </div>
+                
+                <div class="results-content">
+                    <div class="score-circle">
+                        <div class="circle-bg"></div>
+                        <div class="circle-progress" id="circleProgress"></div>
+                        <div class="score-value">
+                            <span id="scorePercent">0%</span>
+                            <span class="score-label">правильно</span>
+                        </div>
+                    </div>
+                    
+                    <div class="results-details">
+                        <h3 id="resultMessage">Отличный результат!</h3>
+                        <p id="resultDescription">Вы показали отличные знания по теме "Кодирование информации".</p>
+                        
+                        <div class="results-stats">
+                            <div class="stat-box correct">
+                                <div class="stat-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <span class="stat-value" id="correctAnswers">0</span>
+                                    <span class="stat-label">Правильных ответов</span>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-box wrong">
+                                <div class="stat-icon">
+                                    <i class="fas fa-times-circle"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <span class="stat-value" id="wrongAnswers">0</span>
+                                    <span class="stat-label">Неправильных ответов</span>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-box time">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <span class="stat-value" id="timeSpent">0:00</span>
+                                    <span class="stat-label">Затраченное время</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="results-actions">
+                            <button class="btn btn-primary" onclick="restartTest()">
+                                <i class="fas fa-redo"></i> Пройти ещё раз
+                            </button>
+                            <button class="btn btn-secondary" onclick="showTestSelection()">
+                                <i class="fas fa-list"></i> Выбрать другой тест
+                            </button>
+                            <button class="btn btn-outline" onclick="location.href='content.html'">
+                                <i class="fas fa-book"></i> К учебнику
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СОВЕТЫ ПО ПОДГОТОВКЕ -->
+        <section class="test-tips">
+            <div class="container">
+                <h2 class="section-title">Как лучше подготовиться к тестам?</h2>
+                
+                <div class="tips-container">
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-book-reader"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Изучите теорию</h4>
+                            <p>Перед тестом прочитайте соответствующий раздел в учебнике. Обратите внимание на формулы и примеры.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Решите задачи</h4>
+                            <p>Попрактикуйтесь на задачах из раздела "Практика". Это поможет лучше понять материал.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Следите за временем</h4>
+                            <p>На каждый вопрос рекомендуется тратить не более 1-2 минут. Не задерживайтесь на сложных вопросах.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-undo-alt"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Повторяйте</h4>
+                            <p>Если результат не устраивает, пройдите тест ещё раз. Каждый раз вопросы в итоговом тесте разные.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <span class="logo">InfoCourse</span>
+                    <p>Тестирование знаний по информатике. Автоматическая проверка, мгновенные результаты.</p>
+                    <div class="social-links">
+                        <a href="https://vk.com/school7birsk"><i class="fab fa-vk"></i></a>
+                        <a href="https://t.me/durov_russia"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.youtube.com/watch?v=qjPH9njnaVU"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Тесты</h4>
+                    <ul>
+                        <li><a href="#" onclick="startTest('coding')">Кодирование информации</a></li>
+                        <li><a href="#" onclick="startTest('systems')">Системы счисления</a></li>
+                        <li><a href="#" onclick="startTest('logic')">Математическая логика</a></li>
+                        <li><a href="#" onclick="startTest('final')">Итоговый тест</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="content.html">Учебник</a></li>
+                        <li><a href="test.html">Тесты</a></li>
+                        <li><a href="practice.html">Практика</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Поддержка</h4>
+                    <p>Нашли ошибку в тесте? Сообщите нам!</p>
+                    <p><i class="fas fa-envelope"></i> kolokolov.mih@yandex.ru</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Учебный курс по информатике. Все материалы защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="test-data.js"></script>
+    <script>
+        // Таймер для теста
+        let testTimer = null;
+        let timeLeft = 900; // 15 минут в секундах (для 10 вопросов)
+        let testStartTime = null;
+        
+        // Функция для начала теста
+        function startTest(testId) {
+            // Сохраняем выбранный тест
+            currentTest = testData[testId];
+            currentQuestion = 0;
+            userAnswers = [];
+            
+            // Устанавливаем время в зависимости от теста
+            if (testId === 'coding') timeLeft = 900; // 15 минут
+            else if (testId === 'systems') timeLeft = 1200; // 20 минут
+            else if (testId === 'logic') timeLeft = 600; // 10 минут
+            else if (testId === 'final') timeLeft = 1800; // 30 минут
+            
+            testStartTime = new Date();
+            
+            // Прячем выбор тестов, показываем интерфейс теста
+            document.querySelector('.test-selection').style.display = 'none';
+            document.querySelector('.test-tips').style.display = 'none';
+            document.getElementById('testInterface').style.display = 'block';
+            document.getElementById('testResults').style.display = 'none';
+            
+            // Устанавливаем заголовок теста
+            document.getElementById('testTitle').textContent = currentTest.title;
+            document.getElementById('totalQuestions').textContent = currentTest.questions.length;
+            
+            // Загружаем первый вопрос
+            loadQuestion();
+            
+            // Запускаем таймер
+            startTimer();
+        }
+        
+        // Функция для запуска таймера
+        function startTimer() {
+            if (testTimer) clearInterval(testTimer);
+            
+            updateTimerDisplay();
+            
+            testTimer = setInterval(function() {
+                timeLeft--;
+                updateTimerDisplay();
+                
+                if (timeLeft <= 0) {
+                    clearInterval(testTimer);
+                    finishTest();
+                }
+            }, 1000);
+        }
+        
+        // Функция для обновления отображения таймера
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            document.getElementById('timerValue').textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+        
+        // Функция для загрузки вопроса
+        function loadQuestion() {
+            const question = currentTest.questions[currentQuestion];
+            const container = document.getElementById('questionContainer');
+            
+            let html = `
+                <div class="question-text">
+                    <div class="question-number">Вопрос ${currentQuestion + 1}</div>
+                    <h3>${question.question}</h3>
+                </div>
+                <div class="options-container">
+            `;
+            
+            question.options.forEach((opt, idx) => {
+                const checked = userAnswers[currentQuestion] === idx ? 'checked' : '';
+                html += `
+                    <label class="option">
+                        <input type="radio" name="answer" value="${idx}" ${checked} onchange="saveAnswer(${idx})">
+                        <span class="option-marker"></span>
+                        <span class="option-text">${opt}</span>
+                    </label>
+                `;
+            });
+            
+            html += '</div>';
+            container.innerHTML = html;
+            
+            // Обновляем прогресс
+            document.getElementById('currentQuestion').textContent = currentQuestion + 1;
+            document.getElementById('questionCounter').textContent = `Вопрос ${currentQuestion + 1} из ${currentTest.questions.length}`;
+            
+            const progress = ((currentQuestion + 1) / currentTest.questions.length) * 100;
+            document.getElementById('progressFill').style.width = `${progress}%`;
+            
+            // Обновляем состояние кнопок
+            document.getElementById('prevBtn').disabled = currentQuestion === 0;
+        }
+        
+        // Функция для сохранения ответа
+        function saveAnswer(answerIdx) {
+            userAnswers[currentQuestion] = answerIdx;
+        }
+        
+        // Функция для перехода к следующему вопросу
+        function nextQuestion() {
+            if (userAnswers[currentQuestion] === undefined) {
+                alert('Пожалуйста, выберите ответ перед переходом к следующему вопросу.');
+                return;
+            }
+            
+            if (currentQuestion < currentTest.questions.length - 1) {
+                currentQuestion++;
+                loadQuestion();
+            } else {
+                finishTest();
+            }
+        }
+        
+        // Функция для возврата к предыдущему вопросу
+        function prevQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                loadQuestion();
+            }
+        }
+        
+        // Функция для завершения теста
+        function finishTest() {
+            clearInterval(testTimer);
+            
+            // Считаем результаты
+            let correct = 0;
+            currentTest.questions.forEach((q, idx) => {
+                if (userAnswers[idx] === q.correct) correct++;
+            });
+            
+            const score = Math.round((correct / currentTest.questions.length) * 100);
+            const wrong = currentTest.questions.length - correct;
+            
+            // Рассчитываем затраченное время
+            const timeSpent = testStartTime ? Math.floor((new Date() - testStartTime) / 1000) : 0;
+            const minutesSpent = Math.floor(timeSpent / 60);
+            const secondsSpent = timeSpent % 60;
+            
+            // Прячем интерфейс теста, показываем результаты
+            document.getElementById('testInterface').style.display = 'none';
+            document.getElementById('testResults').style.display = 'block';
+            
+            // Устанавливаем результаты
+            document.getElementById('testSubtitle').textContent = currentTest.title;
+            document.getElementById('scorePercent').textContent = `${score}%`;
+            document.getElementById('correctAnswers').textContent = correct;
+            document.getElementById('wrongAnswers').textContent = wrong;
+            document.getElementById('timeSpent').textContent = 
+                `${minutesSpent.toString().padStart(2, '0')}:${secondsSpent.toString().padStart(2, '0')}`;
+            
+            // Анимация круга прогресса
+            const circleProgress = document.getElementById('circleProgress');
+            circleProgress.style.strokeDasharray = `${score * 3.77} 377`;
+            
+            // Устанавливаем сообщение в зависимости от результата
+            const resultMessage = document.getElementById('resultMessage');
+            const resultDescription = document.getElementById('resultDescription');
+            
+            if (score >= 90) {
+                resultMessage.textContent = 'Отличный результат!';
+                resultDescription.textContent = 'Вы отлично знаете материал! Можете переходить к следующей теме.';
+            } else if (score >= 70) {
+                resultMessage.textContent = 'Хороший результат!';
+                resultDescription.textContent = 'Вы хорошо знаете материал, но есть что повторить.';
+            } else if (score >= 50) {
+                resultMessage.textContent = 'Удовлетворительно';
+                resultDescription.textContent = 'Рекомендуем ещё раз изучить материал и пройти тест заново.';
+            } else {
+                resultMessage.textContent = 'Нужно подтянуть знания';
+                resultDescription.textContent = 'Рекомендуем внимательно изучить учебник и пройти тест ещё раз.';
+            }
+        }
+        
+        // Функция для перезапуска теста
+        function restartTest() {
+            const testId = Object.keys(testData).find(key => testData[key] === currentTest);
+            startTest(testId);
+        }
+        
+        // Функция для возврата к выбору теста
+        function showTestSelection() {
+            document.getElementById('testInterface').style.display = 'none';
+            document.getElementById('testResults').style.display = 'none';
+            document.querySelector('.test-selection').style.display = 'block';
+            document.querySelector('.test-tips').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

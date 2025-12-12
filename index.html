@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информатика: полный курс</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ШАПКА - лого слева, меню справа -->
+        <header class="container">
+            <div class="header-content">
+                <span class="logo">InfoCourse</span>
+                <nav>
+                    <ul>
+                        <li class="active"><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                        <li><a href="content.html"><i class="fas fa-book"></i> Учебник</a></li>
+                        <li><a href="test.html"><i class="fas fa-question-circle"></i> Тесты</a></li>
+                        <li><a href="practice.html"><i class="fas fa-pencil-alt"></i> Практика</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ГЛАВНЫЙ БАННЕР -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <h1>Изучайте информатику <span class="highlight">с нуля до продвинутого уровня</span></h1>
+                    <p class="subtitle">Полный курс по ключевым темам: кодирование информации, системы счисления и математическая логика. Теория, практика и тестирование в одном месте.</p>
+                    <div class="hero-buttons">
+                        <a href="content.html" class="btn btn-primary"><i class="fas fa-play-circle"></i> Начать обучение</a>
+                        <a href="#features" class="btn btn-secondary"><i class="fas fa-info-circle"></i> Узнать больше</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/main-banner.png" alt="Изучение информатики">
+                </div>
+            </div>
+        </section>
+
+        <!-- ОСНОВНЫЕ РАЗДЕЛЫ -->
+        <section class="sections" id="features">
+            <div class="container">
+                <h2 class="section-title">Что вы изучите в этом курсе?</h2>
+                <p class="section-subtitle">Три ключевых раздела информатики с полным объяснением и практикой</p>
+                
+                <div class="section-cards">
+                    <div class="section-card">
+                        <div class="card-icon coding">
+                            <i class="fas fa-file-code"></i>
+                        </div>
+                        <h3>Кодирование информации</h3>
+                        <p>Как компьютер хранит и обрабатывает текст, изображения и звук. Изучите все формулы и стандарты кодирования.</p>
+                        <ul class="card-list">
+                            <li><i class="fas fa-check"></i> Кодирование текста (ASCII, Unicode)</li>
+                            <li><i class="fas fa-check"></i> Растровая графика и модель RGB</li>
+                            <li><i class="fas fa-check"></i> Дискретизация звука</li>
+                            <li><i class="fas fa-check"></i> Формулы расчёта объёма</li>
+                        </ul>
+                        <a href="content.html" onclick="localStorage.setItem('scrollToSection', 'coding');" class="card-link">Изучить раздел →</a>
+                    </div>
+                    
+                    <div class="section-card">
+                        <div class="card-icon systems">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Системы счисления</h3>
+                        <p>Двоичная, восьмеричная, шестнадцатеричная системы. Переводы между системами и арифметические операции.</p>
+                        <ul class="card-list">
+                            <li><i class="fas fa-check"></i> Позиционные и непозиционные СС</li>
+                            <li><i class="fas fa-check"></i> Перевод чисел между системами</li>
+                            <li><i class="fas fa-check"></i> Арифметика в разных СС</li>
+                            <li><i class="fas fa-check"></i> Дробные числа в системах счисления</li>
+                        </ul>
+                        <a href="content.html" onclick="localStorage.setItem('scrollToSection', 'systems');" class="card-link">Изучить раздел →</a>
+                    </div>
+                    
+                    <div class="section-card">
+                        <div class="card-icon logic">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Математическая логика</h3>
+                        <p>Логические операции, таблицы истинности, законы логики. Применение в программировании и решении задач.</p>
+                        <ul class="card-list">
+                            <li><i class="fas fa-check"></i> Логические операции (И, ИЛИ, НЕ)</li>
+                            <li><i class="fas fa-check"></i> Таблицы истинности</li>
+                            <li><i class="fas fa-check"></i> Законы алгебры логики</li>
+                            <li><i class="fas fa-check"></i> Решение логических задач</li>
+                        </ul>
+                        <a href="content.html" onclick="localStorage.setItem('scrollToSection', 'logic');" class="card-link">Изучить раздел →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРИМЕНЕНИЕ ЗНАНИЙ -->
+        <section class="applications">
+            <div class="container">
+                <h2 class="section-title">Где применяются эти знания?</h2>
+                <p class="section-subtitle">Практическое применение тем курса в реальных IT-сферах</p>
+                
+                <div class="application-grid">
+                    <div class="app-item">
+                        <div class="app-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Программирование</h4>
+                        <p>Двоичная система и логика — основа низкоуровневого программирования, алгоритмов и структур данных.</p>
+                    </div>
+                    
+                    <div class="app-item">
+                        <div class="app-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h4>Графика</h4>
+                        <p>Кодирование цвета в RGB используется в веб-дизайне, играх, обработке изображений и видео.</p>
+                    </div>
+                    
+                    <div class="app-item">
+                        <div class="app-icon">
+                            <i class="fas fa-volume-up"></i>
+                        </div>
+                        <h4>Обработка звука</h4>
+                        <p>Дискретизация лежит в основе аудиоформатов (MP3, WAV), голосовой связи и музыкальных редакторов.</p>
+                    </div>
+                    
+                    <div class="app-item">
+                        <div class="app-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4>Передача данных</h4>
+                        <p>Кодирование информации — основа передачи данных в интернете, сетевых протоколов и шифрования.</p>
+                    </div>
+                    
+                    <div class="app-item">
+                        <div class="app-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h4>Архитектура</h4>
+                        <p>Логические схемы и двоичная арифметика используются при проектировании процессоров и памяти.</p>
+                    </div>
+                    
+                    <div class="app-item">
+                        <div class="app-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Кибербезопасность</h4>
+                        <p>Понимание кодирования необходимо для криптографии, стеганографии и анализа безопасности.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРЕИМУЩЕСТВА КУРСА -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Почему стоит выбрать этот курс?</h2>
+                
+                <div class="features-container">
+                    <div class="feature">
+                        <div class="feature-number">01</div>
+                        <div class="feature-content">
+                            <h3>Полная теория</h3>
+                            <p>Все материалы основаны на учебнике. Каждая тема разбита на уроки с примерами, формулами и схемами.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <div class="feature-number">02</div>
+                        <div class="feature-content">
+                            <h3>Практические задачи</h3>
+                            <p>Реальные задачи из учебника с пошаговыми решениями. Возможность проверить свои знания на практике.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <div class="feature-number">03</div>
+                        <div class="feature-content">
+                            <h3>Интерактивные тесты</h3>
+                            <p>Проверка знаний после каждого раздела. Итоговый тест по всему курсу с автоматической проверкой.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <div class="feature-number">04</div>
+                        <div class="feature-content">
+                            <h3>Структурированная подача</h3>
+                            <p>Материал представлен от простого к сложному. Чёткая навигация между разделами и уроками.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРИЗЫВ К ДЕЙСТВИЮ -->
+        <section class="cta">
+            <div class="container cta-container">
+                <h2>Готовы начать обучение?</h2>
+                <p>Выберите, с чего хотите начать: изучить теорию, решить задачи или сразу проверить знания.</p>
+                <div class="cta-buttons">
+                    <a href="content.html" class="btn btn-primary btn-large"><i class="fas fa-book-open"></i> Изучать теорию</a>
+                    <a href="practice.html" class="btn btn-secondary btn-large"><i class="fas fa-tasks"></i> Решать задачи</a>
+                    <a href="test.html" class="btn btn-outline btn-large"><i class="fas fa-clipboard-check"></i> Пройти тест</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОДВАЛ -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <span class="logo">InfoCourse</span>
+                        <p>Образовательный ресурс по информатике. Теория, практика, тестирование в одном месте.</p>
+                        <div class="social-links">
+                            <a href="https://vk.com/school7birsk"><i class="fab fa-vk"></i></a>
+                            <a href="https://t.me/durov_russia"><i class="fab fa-telegram"></i></a>
+                            <a href="https://www.youtube.com/watch?v=qjPH9njnaVU"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Разделы курса</h4>
+                        <ul>
+                            <li><a href="content.html" onclick="localStorage.setItem('scrollToSection', 'coding')">Кодирование информации</a></li>
+                            <li><a href="content.html" onclick="localStorage.setItem('scrollToSection', 'systems')">Системы счисления</a></li>
+                            <li><a href="content.html" onclick="localStorage.setItem('scrollToSection', 'logic')">Математическая логика</a></li>
+                            <li><a href="practice.html">Практические задачи</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Навигация</h4>
+                        <ul>
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="content.html">Учебник</a></li>
+                            <li><a href="test.html">Тесты</a></li>
+                            <li><a href="practice.html">Практика</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Контакты</h4>
+                        <p><i class="fas fa-envelope"></i> kolokolov.mih@yandex.ru</p>
+                        <p><i class="fas fa-phone"></i> +7 (937) 852-04-77</p>
+                        <p>По вопросам сотрудничества и предложений</p>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>© 2026 Учебный курс по информатике. Все материалы защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

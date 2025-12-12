@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика | InfoCourse</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ШАПКА - лого слева, меню справа -->
+        <header class="container">
+            <div class="header-content">
+                <span class="logo">InfoCourse</span>
+                <nav>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                        <li><a href="content.html"><i class="fas fa-book"></i> Учебник</a></li>
+                        <li><a href="test.html"><i class="fas fa-question-circle"></i> Тесты</a></li>
+                        <li class="active"><a href="practice.html"><i class="fas fa-pencil-alt"></i> Практика</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ЗАГОЛОВОК ПРАКТИКИ -->
+        <section class="practice-header">
+            <div class="container">
+                <h1><i class="fas fa-tasks"></i> Практические задачи</h1>
+                <p class="subtitle">15 задач по трём темам курса с подробными решениями. Проверьте свои знания на практике.</p>
+                
+                <div class="practice-stats">
+                    <div class="stat">
+                        <i class="fas fa-file-code"></i>
+                        <span>5 задач по кодированию</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-calculator"></i>
+                        <span>5 задач по системам счисления</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-brain"></i>
+                        <span>5 задач по логике</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-code"></i>
+                        <span>1 задача с программированием</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ВЫБОР ТЕМЫ -->
+        <section class="practice-topics">
+            <div class="container">
+                <div class="topic-tabs">
+                    <button class="topic-tab active" onclick="showTopic('coding')">
+                        <div class="tab-icon">
+                            <i class="fas fa-file-code"></i>
+                        </div>
+                        <h3>Кодирование</h3>
+                        <p>5 задач с решениями</p>
+                    </button>
+                    
+                    <button class="topic-tab" onclick="showTopic('systems')">
+                        <div class="tab-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Системы счисления</h3>
+                        <p>5 задач с решениями</p>
+                    </button>
+                    
+                    <button class="topic-tab" onclick="showTopic('logic')">
+                        <div class="tab-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Логика</h3>
+                        <p>5 задач с решениями</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАДАЧИ ПО КОДИРОВАНИЮ -->
+        <section class="practice-content active" id="coding-practice">
+            <div class="container">
+                <div class="topic-header">
+                    <h2><i class="fas fa-file-code"></i> Задачи по кодированию информации</h2>
+                    <p class="topic-description">Решите задачи на расчёт объёма информации, мощности алфавита, кодирование изображений и звука.</p>
+                </div>
+                
+                <!-- Задача 1 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 1</div>
+                        <div class="problem-difficulty easy">Лёгкая</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Мощность алфавита</h3>
+                        <p>Сообщение занимает 3 страницы по 25 строк. В каждой строке записано по 60 символов. Информационный объём сообщения — 11250 байтов. Найдите, сколько символов содержит алфавит, на котором записано это сообщение.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('coding-1')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="coding-1">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Найдем общее количество символов</h5>
+                                        <p>k = 3 × 25 × 60 = 4500 символов</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Переведем объём в биты</h5>
+                                        <p>I = 11250 байт × 8 = 90000 бит</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Найдем вес одного символа</h5>
+                                        <p>i = I / k = 90000 / 4500 = 20 бит</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Найдем мощность алфавита</h5>
+                                        <p>N = 2<sup>i</sup> = 2<sup>20</sup> = 1 048 576 символов</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Алфавит содержит <strong>1 048 576 символов</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 2 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 2</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Кодирование изображения</h3>
+                        <p>Рисунок размером 512 × 256 пикселей сохранили в виде несжатого файла. Объём получившегося файла — 384 Кбайт. Какое максимальное количество цветов могло быть использовано в палитре изображения?</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('coding-2')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="coding-2">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Найдем количество пикселей</h5>
+                                        <p>k = 512 × 256 = 131072 пикселя</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Переведем объём в биты</h5>
+                                        <p>I = 384 Кбайт × 1024 × 8 = 3145728 бит</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Найдем глубину цвета</h5>
+                                        <p>i = I / k = 3145728 / 131072 = 24 бита</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Найдем количество цветов</h5>
+                                        <p>N = 2<sup>i</sup> = 2<sup>24</sup> = 16 777 216 цветов</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Палитра содержит <strong>16 777 216 цветов</strong> (True Color).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 3 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 3</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Звуковой файл</h3>
+                        <p>Производилась запись звука с частотой дискретизации 44 100 Гц. При записи использовались 32-битные значения. Запись длится 2 минуты, её результаты записываются в файл без сжатия. Какой размер будет иметь записанный файл в мегабайтах?</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('coding-3')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="coding-3">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Переведем время в секунды</h5>
+                                        <p>t = 2 × 60 = 120 секунд</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Применим формулу для моно-звука (n = 1)</h5>
+                                        <p>I = V × i × t × n</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Подставим значения</h5>
+                                        <p>I = 44100 Гц × 32 бита × 120 сек × 1 = 169 344 000 бит</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Переведем в мегабайты</h5>
+                                        <p>169344000 бит / 8 = 21 168 000 байт</p>
+                                        <p>21 168 000 байт / 1024² ≈ 20,19 Мбайт</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Размер файла составляет <strong>~20,2 Мбайт</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 4 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 4</div>
+                        <div class="problem-difficulty easy">Лёгкая</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Текстовый документ</h3>
+                        <p>В кодировке Unicode каждый символ кодируется 16 битами. Определите размер следующего предложения в этой кодировке: "Информатика — это интересно!" (без кавычек).</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('coding-4')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="coding-4">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Подсчитаем количество символов</h5>
+                                        <p>"Информатика — это интересно!" = 30 символов (включая пробелы и знаки препинания)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>В Unicode (UTF-16)</h5>
+                                        <p>i = 16 бит = 2 байта на символ</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Найдем объём</h5>
+                                        <p>I = k × i = 30 × 2 байта = 60 байт</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Размер предложения составляет <strong>60 байт</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 5 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 5</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Сравнение объёмов</h3>
+                        <p>Два изображения имеют одинаковый размер 800 × 600 пикселей. Первое изображение использует палитру из 256 цветов, второе — 65 536 цветов. Во сколько раз объём второго изображения больше объёма первого?</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('coding-5')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="coding-5">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Первое изображение</h5>
+                                        <p>N = 256 = 2<sup>8</sup>, значит i₁ = 8 бит</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Второе изображение</h5>
+                                        <p>N = 65536 = 2<sup>16</sup>, значит i₂ = 16 бит</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Количество пикселей одинаковое</h5>
+                                        <p>k = 800 × 600 = 480000 пикселей</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Объёмы изображений</h5>
+                                        <p>I₁ = k × i₁, I₂ = k × i₂</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">5</div>
+                                    <div class="step-content">
+                                        <h5>Отношение объёмов</h5>
+                                        <p>I₂ / I₁ = (k × i₂) / (k × i₁) = i₂ / i₁ = 16 / 8 = 2</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Объём второго изображения <strong>в 2 раза больше</strong> объёма первого.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАДАЧИ ПО СИСТЕМАМ СЧИСЛЕНИЯ -->
+        <section class="practice-content" id="systems-practice">
+            <div class="container">
+                <div class="topic-header">
+                    <h2><i class="fas fa-calculator"></i> Задачи по системам счисления</h2>
+                    <p class="topic-description">Решите задачи на перевод чисел между системами счисления, арифметические операции и работу с дробными числами.</p>
+                </div>
+                
+                <!-- Задача 1 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 1</div>
+                        <div class="problem-difficulty easy">Лёгкая</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Перевод в двоичную систему</h3>
+                        <p>Переведите число 173<sub>10</sub> в двоичную систему счисления.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('systems-1')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="systems-1">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Делим число на 2, записываем остатки</h5>
+                                        <div class="conversion-steps">
+                                            <p>173 ÷ 2 = 86 (остаток 1)</p>
+                                            <p>86 ÷ 2 = 43 (остаток 0)</p>
+                                            <p>43 ÷ 2 = 21 (остаток 1)</p>
+                                            <p>21 ÷ 2 = 10 (остаток 1)</p>
+                                            <p>10 ÷ 2 = 5 (остаток 0)</p>
+                                            <p>5 ÷ 2 = 2 (остаток 1)</p>
+                                            <p>2 ÷ 2 = 1 (остаток 0)</p>
+                                            <p>1 ÷ 2 = 0 (остаток 1)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Читаем остатки снизу вверх</h5>
+                                        <p>Остатки: 1, 0, 1, 0, 1, 1, 0, 1</p>
+                                        <p>Читаем снизу вверх: 10101101</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>173<sub>10</sub> = <strong>10101101<sub>2</sub></strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 2 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 2</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Сложение в двоичной системе</h3>
+                        <p>Выполните сложение двоичных чисел: 1101101<sub>2</sub> + 1011011<sub>2</sub>. Проверьте результат, переведя числа в десятичную систему.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('systems-2')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="systems-2">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Сложим двоичные числа</h5>
+                                        <div class="binary-addition">
+                                            <pre>
+   1101101
++ 1011011
+---------
+  11001000
+                                            </pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Проверка: переведём слагаемые в десятичную систему</h5>
+                                        <p>1101101<sub>2</sub> = 1×2⁶ + 1×2⁵ + 0×2⁴ + 1×2³ + 1×2² + 0×2¹ + 1×2⁰</p>
+                                        <p>= 64 + 32 + 0 + 8 + 4 + 0 + 1 = 109<sub>10</sub></p>
+                                        
+                                        <p>1011011<sub>2</sub> = 1×2⁶ + 0×2⁵ + 1×2⁴ + 1×2³ + 0×2² + 1×2¹ + 1×2⁰</p>
+                                        <p>= 64 + 0 + 16 + 8 + 0 + 2 + 1 = 91<sub>10</sub></p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Сложим в десятичной системе</h5>
+                                        <p>109 + 91 = 200<sub>10</sub></p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Проверим результат</h5>
+                                        <p>11001000<sub>2</sub> = 1×2⁷ + 1×2⁶ + 0×2⁵ + 0×2⁴ + 1×2³ + 0×2² + 0×2¹ + 0×2⁰</p>
+                                        <p>= 128 + 64 + 0 + 0 + 8 + 0 + 0 + 0 = 200<sub>10</sub> ✓</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>1101101<sub>2</sub> + 1011011<sub>2</sub> = <strong>11001000<sub>2</sub></strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 3 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 3</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Перевод в шестнадцатеричную систему</h3>
+                        <p>Переведите число 100011010111<sub>2</sub> в шестнадцатеричную систему счисления.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('systems-3')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="systems-3">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Разобьём на тетрады (по 4 цифры) справа налево</h5>
+                                        <p>100011010111 → разбиваем: <strong>1000 1101 0111</strong></p>
+                                        <p class="note">При необходимости дополняем слева нулями, но здесь уже по 4 цифры в каждой группе.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Переведём каждую тетраду в шестнадцатеричную цифру</h5>
+                                        <div class="conversion-table">
+                                            <div class="conversion-row">
+                                                <span>1000<sub>2</sub></span>
+                                                <span>= 8<sub>10</sub></span>
+                                                <span>= 8<sub>16</sub></span>
+                                            </div>
+                                            <div class="conversion-row">
+                                                <span>1101<sub>2</sub></span>
+                                                <span>= 13<sub>10</sub></span>
+                                                <span>= D<sub>16</sub></span>
+                                            </div>
+                                            <div class="conversion-row">
+                                                <span>0111<sub>2</sub></span>
+                                                <span>= 7<sub>10</sub></span>
+                                                <span>= 7<sub>16</sub></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Запишем результат</h5>
+                                        <p>Объединяем шестнадцатеричные цифры: 8 D 7</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>100011010111<sub>2</sub> = <strong>8D7<sub>16</sub></strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 4 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 4</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Перевод дробных чисел</h3>
+                        <p>Переведите число 0,625<sub>10</sub> в двоичную систему счисления.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('systems-4')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="systems-4">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Умножаем дробную часть на 2</h5>
+                                        <div class="conversion-steps">
+                                            <p>0,625 × 2 = 1,25 (целая часть 1)</p>
+                                            <p>0,25 × 2 = 0,5 (целая часть 0)</p>
+                                            <p>0,5 × 2 = 1,0 (целая часть 1)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Записываем целые части по порядку</h5>
+                                        <p>Целые части: 1, 0, 1</p>
+                                        <p>Записываем после запятой: 0,101</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>0,625<sub>10</sub> = <strong>0,101<sub>2</sub></strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 5 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 5</div>
+                        <div class="problem-difficulty hard">Сложная</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Арифметика в восьмеричной системе</h3>
+                        <p>Выполните вычитание в восьмеричной системе: 777<sub>8</sub> - 666<sub>8</sub>.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('systems-5')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="systems-5">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Вычитаем поразрядно справа налево</h5>
+                                        <div class="binary-addition">
+                                            <pre>
+   777
+- 666
+-----
+   111
+                                            </pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Проверим результат в десятичной системе</h5>
+                                        <p>777<sub>8</sub> = 7×8² + 7×8¹ + 7×8⁰ = 448 + 56 + 7 = 511<sub>10</sub></p>
+                                        <p>666<sub>8</sub> = 6×8² + 6×8¹ + 6×8⁰ = 384 + 48 + 6 = 438<sub>10</sub></p>
+                                        <p>511 - 438 = 73<sub>10</sub></p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Проверим результат в восьмеричной системе</h5>
+                                        <p>111<sub>8</sub> = 1×8² + 1×8¹ + 1×8⁰ = 64 + 8 + 1 = 73<sub>10</sub> ✓</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>777<sub>8</sub> - 666<sub>8</sub> = <strong>111<sub>8</sub></strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАДАЧИ ПО ЛОГИКЕ -->
+        <section class="practice-content" id="logic-practice">
+            <div class="container">
+                <div class="topic-header">
+                    <h2><i class="fas fa-brain"></i> Задачи по математической логике</h2>
+                    <p class="topic-description">Решите задачи на таблицы истинности, упрощение логических выражений и применение логики в программировании.</p>
+                </div>
+                
+                <!-- Задача 1 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 1</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Таблица истинности</h3>
+                        <p>Постройте таблицу истинности для логического выражения: ¬(A ∧ B) → (A ∨ ¬B)</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('logic-1')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="logic-1">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Составим таблицу со всеми возможными значениями A и B</h5>
+                                        <p>Для 2 переменных будет 2² = 4 комбинации:</p>
+                                        <div class="truth-table">
+                                            <table>
+                                                <thead>
+                                                    <tr>
+                                                        <th>A</th>
+                                                        <th>B</th>
+                                                        <th>A ∧ B</th>
+                                                        <th>¬(A ∧ B)</th>
+                                                        <th>¬B</th>
+                                                        <th>A ∨ ¬B</th>
+                                                        <th>¬(A ∧ B) → (A ∨ ¬B)</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Анализ результата</h5>
+                                        <p>Выражение <strong>¬(A ∧ B) → (A ∨ ¬B)</strong> ложно только в одном случае: когда A=0, B=1.</p>
+                                        <p>Во всех остальных случаях выражение истинно.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Выражение ложно только при <strong>A=0, B=1</strong>. В остальных случаях истинно.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 2 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 2</div>
+                        <div class="problem-difficulty hard">Сложная</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Упрощение выражения</h3>
+                        <p>Упростите логическое выражение, используя законы алгебры логики: (A → B) ∧ (B → A)</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('logic-2')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="logic-2">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Заменим импликации</h5>
+                                        <p>A → B = ¬A ∨ B</p>
+                                        <p>B → A = ¬B ∨ A</p>
+                                        <p>Получаем: (¬A ∨ B) ∧ (¬B ∨ A)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Применим дистрибутивный закон</h5>
+                                        <p>(¬A ∨ B) ∧ (¬B ∨ A) = (¬A ∧ ¬B) ∨ (¬A ∧ A) ∨ (B ∧ ¬B) ∨ (B ∧ A)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Упростим противоречия</h5>
+                                        <p>¬A ∧ A = 0</p>
+                                        <p>B ∧ ¬B = 0</p>
+                                        <p>Получаем: (¬A ∧ ¬B) ∨ 0 ∨ 0 ∨ (A ∧ B)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h5>Упростим дальше</h5>
+                                        <p>(¬A ∧ ¬B) ∨ (A ∧ B) = A ↔ B (это определение эквивалентности)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>(A → B) ∧ (B → A) = <strong>A ↔ B</strong> (эквивалентность)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 3 (с программированием) -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 3</div>
+                        <div class="problem-difficulty hard">Сложная</div>
+                        <div class="problem-tag programming">С программированием</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Решение с помощью программирования</h3>
+                        <p>Напишите программу на Python, которая находит все наборы значений переменных A, B, C, при которых выражение (A ∨ ¬B) ∧ (¬A ∨ C) истинно.</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('logic-3')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="logic-3">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение (Python):</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Напишем программу для перебора всех комбинаций</h5>
+                                        <div class="code-block">
+<pre><code># Программа для нахождения всех наборов значений переменных,
+# при которых выражение (A ∨ ¬B) ∧ (¬A ∨ C) истинно
+
+print("Наборы (A, B, C), при которых выражение (A ∨ ¬B) ∧ (¬A ∨ C) истинно:")
+print("=" * 60)
+print("A  B  C  |  Результат")
+print("-" * 60)
+
+# Счётчик истинных наборов
+true_count = 0
+
+# Перебираем все возможные значения A, B, C (0 или 1)
+for A in [0, 1]:
+    for B in [0, 1]:
+        for C in [0, 1]:
+            # Вычисляем выражение (A ∨ ¬B) ∧ (¬A ∨ C)
+            part1 = A or (not B)   # A ∨ ¬B
+            part2 = (not A) or C   # ¬A ∨ C
+            result = part1 and part2  # (A ∨ ¬B) ∧ (¬A ∨ C)
+            
+            # Выводим результат
+            print(f"{A}  {B}  {C}  |  {int(result)}")
+            
+            # Считаем истинные наборы
+            if result:
+                true_count += 1
+
+print("-" * 60)
+print(f"Всего истинных наборов: {true_count} из 8")
+print("=" * 60)</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Результат выполнения программы</h5>
+                                        <div class="output-block">
+<pre><code>Наборы (A, B, C), при которых выражение (A ∨ ¬B) ∧ (¬A ∨ C) истинно:
+============================================================
+A  B  C  |  Результат
+------------------------------------------------------------
+0  0  0  |  1
+0  0  1  |  1
+0  1  0  |  0
+0  1  1  |  1
+1  0  0  |  1
+1  0  1  |  1
+1  1  0  |  1
+1  1  1  |  1
+------------------------------------------------------------
+Всего истинных наборов: 7 из 8
+============================================================</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h5>Анализ результата</h5>
+                                        <p>Выражение <strong>(A ∨ ¬B) ∧ (¬A ∨ C)</strong> ложно только в одном случае: когда A=0, B=1, C=0.</p>
+                                        <p>Во всех остальных 7 случаях выражение истинно.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Выражение <strong>(A ∨ ¬B) ∧ (¬A ∨ C)</strong> истинно в 7 случаях из 8. Ложно только при <strong>A=0, B=1, C=0</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 4 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 4</div>
+                        <div class="problem-difficulty medium">Средняя</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Законы де Моргана</h3>
+                        <p>Чему равно ¬(A ∧ B) по закону де Моргана?</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('logic-4')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="logic-4">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Первый закон де Моргана</h5>
+                                        <p>¬(A ∧ B) = ¬A ∨ ¬B</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h5>Второй закон де Моргана</h5>
+                                        <p>¬(A ∨ B) = ¬A ∧ ¬B</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>По закону де Моргана: ¬(A ∧ B) = <strong>¬A ∨ ¬B</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Задача 5 -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-number">Задача 5</div>
+                        <div class="problem-difficulty easy">Лёгкая</div>
+                    </div>
+                    <div class="problem-body">
+                        <h3>Логическая операция И</h3>
+                        <p>Какая операция истинна только тогда, когда оба операнда истинны?</p>
+                        
+                        <button class="btn btn-outline solution-toggle" onclick="toggleSolution('logic-5')">
+                            <i class="fas fa-eye"></i> Показать решение
+                        </button>
+                        
+                        <div class="solution" id="logic-5">
+                            <div class="solution-header">
+                                <h4><i class="fas fa-check-circle"></i> Решение:</h4>
+                            </div>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h5>Конъюнкция (логическое И)</h5>
+                                        <p>Операция истинна только когда A=1 и B=1</p>
+                                        <div class="truth-table">
+                                            <table>
+                                                <thead>
+                                                    <tr>
+                                                        <th>A</th>
+                                                        <th>B</th>
+                                                        <th>A ∧ B</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr><td>0</td><td>0</td><td>0</td></tr>
+                                                    <tr><td>0</td><td>1</td><td>0</td></tr>
+                                                    <tr><td>1</td><td>0</td><td>0</td></tr>
+                                                    <tr><td>1</td><td>1</td><td>1</td></tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="solution-answer">
+                                <h5><i class="fas fa-flag-checkered"></i> Ответ:</h5>
+                                <p>Только операция <strong>конъюнкция (логическое И, ∧)</strong> истинна только когда оба операнда истинны.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СОВЕТЫ ПО РЕШЕНИЮ ЗАДАЧ -->
+        <section class="practice-tips">
+            <div class="container">
+                <h2 class="section-title">Как эффективно решать задачи?</h2>
+                
+                <div class="tips-container">
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Анализируйте условие</h4>
+                            <p>Внимательно прочитайте условие задачи, выделите ключевые данные и что нужно найти.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-list-ol"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Разбивайте на шаги</h4>
+                            <p>Сложные задачи разбивайте на простые шаги. Решайте последовательно.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-check-double"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Проверяйте решение</h4>
+                            <p>После решения проверьте ответ. Для задач с числами сделайте проверку обратным действием.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip">
+                        <div class="tip-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Сначала пробуйте сами</h4>
+                            <p>Попробуйте решить задачу самостоятельно, прежде чем смотреть решение.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <span class="logo">InfoCourse</span>
+                    <p>Практические задачи по информатике с подробными решениями и объяснениями.</p>
+                    <div class="social-links">
+                        <a href="https://vk.com/school7birsk"><i class="fab fa-vk"></i></a>
+                        <a href="https://t.me/durov_russia"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.youtube.com/watch?v=qjPH9njnaVU"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Темы задач</h4>
+                    <ul>
+                        <li><a href="content.html" onclick="localStorage.setItem('scrollToSection', 'coding')">Кодирование (5 задач)</a></li>
+                        <li><a href="content.html" onclick="localStorage.setItem('scrollToSection', 'systems')">Системы счисления (5 задач)</a></li>
+                        <li><a href="content.html" onclick="localStorage.setItem('scrollToSection', 'logic')">Логика (5 задач)</a></li>
+                        <li><a href="content.html">Вернуться к теории</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="content.html">Учебник</a></li>
+                        <li><a href="test.html">Тесты</a></li>
+                        <li><a href="practice.html">Практика</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Помощь</h4>
+                    <p>Затрудняетесь с решением? Изучите теорию в учебнике или посмотрите похожие примеры.</p>
+                    <p><i class="fas fa-envelope"></i> kolokolov.mih@yandex.ru</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Учебный курс по информатике. Все материалы защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Функция для переключения тем задач
+        function showTopic(topicId) {
+            // Скрываем все разделы задач
+            document.querySelectorAll('.practice-content').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Убираем активность у всех вкладок
+            document.querySelectorAll('.topic-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Показываем выбранный раздел
+            document.getElementById(topicId + '-practice').classList.add('active');
+            
+            // Активируем соответствующую вкладку
+            const activeTab = document.querySelector(`.topic-tab[onclick="showTopic('${topicId}')"]`);
+            if (activeTab) {
+                activeTab.classList.add('active');
+            }
+        }
+        
+        // Функция для показа/скрытия решений
+        function toggleSolution(solutionId) {
+            const solution = document.getElementById(solutionId);
+            const button = event.target.closest('.solution-toggle');
+            
+            if (solution.style.display === 'block') {
+                solution.style.display = 'none';
+                button.innerHTML = '<i class="fas fa-eye"></i> Показать решение';
+            } else {
+                solution.style.display = 'block';
+                button.innerHTML = '<i class="fas fa-eye-slash"></i> Скрыть решение';
+            }
+        }
+        
+        // При загрузке страницы показываем первую тему
+        document.addEventListener('DOMContentLoaded', function() {
+            showTopic('coding');
+        });
+    </script>
+    <script>
+    // Функция для показа/скрытия решений
+    function toggleSolution(solutionId) {
+        const solution = document.getElementById(solutionId);
+        const button = event.target.closest('.solution-toggle');
+        
+        if (solution.style.display === 'block' || getComputedStyle(solution).display === 'block') {
+            solution.style.display = 'none';
+            button.innerHTML = '<i class="fas fa-eye"></i> Показать решение';
+        } else {
+            solution.style.display = 'block';
+            button.innerHTML = '<i class="fas fa-eye-slash"></i> Скрыть решение';
+        }
+    }
+    
+    // Изначально скрываем все решения
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('.solution').forEach(solution => {
+            solution.style.display = 'none';
+        });
+    });
+    </script>
+</body>
+</html>

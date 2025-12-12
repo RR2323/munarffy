@@ -1,0 +1,2249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебник | InfoCourse</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ШАПКА -->
+        <header class="container">
+            <div class="header-content">
+                <span class="logo">InfoCourse</span>
+                <nav>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                        <li class="active"><a href="content.html"><i class="fas fa-book"></i> Учебник</a></li>
+                        <li><a href="test.html"><i class="fas fa-question-circle"></i> Тесты</a></li>
+                        <li><a href="practice.html"><i class="fas fa-pencil-alt"></i> Практика</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ЗАГОЛОВОК УЧЕБНИКА -->
+        <section class="content-header">
+            <div class="container">
+                <h1><i class="fas fa-graduation-cap"></i> Полный учебник по информатике</h1>
+                <p class="subtitle">Вся теория из учебника: кодирование информации, системы счисления и математическая логика с примерами и задачами.</p>
+                
+                <div class="content-stats">
+                    <div class="stat">
+                        <i class="fas fa-file-alt"></i>
+                        <span>3 раздела</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-list-ol"></i>
+                        <span>14 уроков</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-tasks"></i>
+                        <span>20+ задач с решениями</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>10+ часов материала</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ВЫБОР РАЗДЕЛА -->
+        <section class="section-navigation">
+            <div class="container">
+                <div class="section-tabs">
+                    <div class="tab active" onclick="showSection('coding')">
+                        <div class="tab-icon">
+                            <i class="fas fa-file-code"></i>
+                        </div>
+                        <h3>Кодирование информации</h3>
+                        <p>4 урока с примерами</p>
+                        <span class="tab-badge">Текст, изображения, звук</span>
+                    </div>
+                    
+                    <div class="tab" onclick="showSection('systems')">
+                        <div class="tab-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Системы счисления</h3>
+                        <p>6 уроков с примерами</p>
+                        <span class="tab-badge">Двоичная, восьмеричная, 16-ричная</span>
+                    </div>
+                    
+                    <div class="tab" onclick="showSection('logic')">
+                        <div class="tab-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Логика в информатике</h3>
+                        <p>4 урока с примерами</p>
+                        <span class="tab-badge">Логические операции, таблицы истинности</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- РАЗДЕЛ КОДИРОВАНИЯ -->
+        <section class="content-section active" id="coding-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-file-code"></i> Кодирование информации</h2>
+                    <p class="section-description">Как компьютер хранит и обрабатывает текст, изображения и звук. Формулы расчёта объёма информации, стандарты кодирования.</p>
+                </div>
+
+                <div class="lessons-container">
+                    <!-- Сайдбар с уроками -->
+                    <div class="lesson-sidebar">
+                        <div class="lesson-nav">
+                            <div class="lesson-nav-item active" onclick="showLesson('coding', 1)">
+                                <span class="lesson-number">Урок 1</span>
+                                <h4>Кодирование текста</h4>
+                                <p>Алфавит, мощность, объём текста</p>
+                                <div class="lesson-meta">1 задача с решением</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('coding', 2)">
+                                <span class="lesson-number">Урок 2</span>
+                                <h4>Кодирование изображений</h4>
+                                <p>Растровая графика, модель RGB</p>
+                                <div class="lesson-meta">1 задача с решением</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('coding', 3)">
+                                <span class="lesson-number">Урок 3</span>
+                                <h4>Кодирование звука</h4>
+                                <p>Дискретизация, формула объёма</p>
+                                <div class="lesson-meta">1 задача с решением</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('coding', 4)">
+                                <span class="lesson-number">Урок 4</span>
+                                <h4>Стандарты и форматы</h4>
+                                <p>ASCII, Unicode, КОИ-7, КОИ-8</p>
+                                <div class="lesson-meta">Сравнительная таблица</div>
+                            </div>
+                        </div>
+                        
+                        <div class="lesson-actions">
+                            <a href="practice.html" class="btn btn-outline btn-block">
+                                <i class="fas fa-tasks"></i> Решить задачи по теме
+                            </a>
+                            <a href="test.html" class="btn btn-primary btn-block" onclick="startTest('coding')">
+                                <i class="fas fa-clipboard-check"></i> Пройти тест
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Контент уроков -->
+                    <div class="lesson-content">
+                        <!-- Урок 1: Кодирование текста -->
+                        <div class="lesson active" id="coding-lesson-1">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-font"></i> Кодирование текста</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Алфавит</span>
+                                    <span class="tag">Мощность</span>
+                                    <span class="tag">Объём текста</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <p><strong>Алфавит</strong> — это набор символов, которые используются в некотором языке с целью представления информации. В качестве символов могут быть использованы буквы, цифры, скобки, специальные знаки.</p>
+                                
+                                <p>Примеры:</p>
+                                <ul>
+                                    <li>Русский алфавит: 33 буквы + пробел + знаки препинания = ~50 символов</li>
+                                    <li>Двоичный алфавит: 2 символа (0 и 1)</li>
+                                </ul>
+                                
+                                <h4>Основные формулы</h4>
+                                <div class="formula-box">
+                                    <h5><i class="fas fa-calculator"></i> Формула мощности алфавита</h5>
+                                    <div class="formula">N = 2<sup>i</sup></div>
+                                    <p>где N — мощность алфавита (количество символов), i — вес одного символа в битах</p>
+                                </div>
+                                
+                                <div class="formula-box">
+                                    <h5><i class="fas fa-calculator"></i> Формула объёма текста</h5>
+                                    <div class="formula">I = k × i</div>
+                                    <p>где I — объём текста в битах, k — количество символов в тексте, i — вес одного символа</p>
+                                </div>
+                                
+                                <h4>Таблица соответствия мощности и веса символа</h4>
+                                <div class="table-container">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>N, символов</th>
+                                                <th>i, бит</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>2</td><td>1</td></tr>
+                                            <tr><td>4</td><td>2</td></tr>
+                                            <tr><td>8</td><td>3</td></tr>
+                                            <tr><td>16</td><td>4</td></tr>
+                                            <tr><td>32</td><td>5</td></tr>
+                                            <tr><td>64</td><td>6</td></tr>
+                                            <tr><td>128</td><td>7</td></tr>
+                                            <tr><td>256</td><td>8</td></tr>
+                                            <tr><td>512</td><td>9</td></tr>
+                                            <tr><td>1024</td><td>10</td></tr>
+                                            <tr><td>2048</td><td>11</td></tr>
+                                            <tr><td>4096</td><td>12</td></tr>
+                                            <tr><td>8192</td><td>13</td></tr>
+                                            <tr><td>16384</td><td>14</td></tr>
+                                            <tr><td>32768</td><td>15</td></tr>
+                                            <tr><td>65536</td><td>16</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <h4>Пример задачи</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Текст состоит из 16 страниц, на каждой странице 32 строки, в каждой строке 64 символа. Объём текста в памяти составляет 12 Кб. Найдите мощность алфавита, используемого для записи текста.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <ol>
+                                            <li>Находим общее количество символов: k = 16 × 32 × 64 = 32768 символов</li>
+                                            <li>Переводим объём в биты: I = 12 Кб = 12 × 1024 × 8 = 98304 бит</li>
+                                            <li>Находим вес одного символа: i = I / k = 98304 / 32768 = 3 бита</li>
+                                            <li>Находим мощность алфавита: N = 2<sup>i</sup> = 2<sup>3</sup> = 8</li>
+                                        </ol>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> мощность алфавита равна 8 символам.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 2: Кодирование изображений -->
+                        <div class="lesson" id="coding-lesson-2">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-image"></i> Кодирование изображений</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Растровая графика</span>
+                                    <span class="tag">Модель RGB</span>
+                                    <span class="tag">Глубина цвета</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <p><strong>Кодирование изображений</strong> — процесс представления визуальной информации в цифровой форме, удобной для хранения и обработки компьютером.</p>
+                                
+                                <h4>Основные параметры</h4>
+                                <div class="params-grid">
+                                    <div class="param-card">
+                                        <div class="param-icon">
+                                            <i class="fas fa-ruler-combined"></i>
+                                        </div>
+                                        <h5>Разрешение (k)</h5>
+                                        <p>Общее количество пикселей: k = ширина × высота</p>
+                                    </div>
+                                    
+                                    <div class="param-card">
+                                        <div class="param-icon">
+                                            <i class="fas fa-palette"></i>
+                                        </div>
+                                        <h5>Глубина цвета (i)</h5>
+                                        <p>Количество бит на один пиксель</p>
+                                    </div>
+                                    
+                                    <div class="param-card">
+                                        <div class="param-icon">
+                                            <i class="fas fa-paint-brush"></i>
+                                        </div>
+                                        <h5>Палитра (N)</h5>
+                                        <p>Количество цветов: N = 2<sup>i</sup></p>
+                                    </div>
+                                </div>
+                                
+                                <h4>Формула объёма изображения</h4>
+                                <div class="formula-box">
+                                    <h5><i class="fas fa-calculator"></i> Объём растрового изображения</h5>
+                                    <div class="formula">I = k × i</div>
+                                    <p>где I — объём в битах, k — количество пикселей, i — глубина цвета</p>
+                                </div>
+                                
+                                <h4>Модель RGB</h4>
+                                <p>Одна из наиболее распространённых моделей представления цвета — RGB (red, green, blue). В этой модели каждый цвет составляется из трёх компонентов: красного (R), зелёного (G) и синего (B).</p>
+                                
+                                <div class="color-examples">
+                                    <div class="color-sample" style="background-color: #ff0000;">
+                                        <span>(255, 0, 0)</span>
+                                        <span>Чистый красный</span>
+                                    </div>
+                                    <div class="color-sample" style="background-color: #00ff00;">
+                                        <span>(0, 255, 0)</span>
+                                        <span>Чистый зелёный</span>
+                                    </div>
+                                    <div class="color-sample" style="background-color: #0000ff;">
+                                        <span>(0, 0, 255)</span>
+                                        <span>Чистый синий</span>
+                                    </div>
+                                    <div class="color-sample" style="background-color: #ffffff; color: #000;">
+                                        <span>(255, 255, 255)</span>
+                                        <span>Белый</span>
+                                    </div>
+                                    <div class="color-sample" style="background-color: #000000;">
+                                        <span>(0, 0, 0)</span>
+                                        <span>Чёрный</span>
+                                    </div>
+                                </div>
+                                
+                                <p>Для кодирования одного пикселя в RGB нужно: i = 3 × 8 = 24 бита (по 8 бит на каждый цвет).</p>
+                                <p>Это позволяет получить N = 2<sup>24</sup> = 16 777 216 различных цветов.</p>
+                                
+                                <h4>Пример задачи</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Изображение имеет размер 128×128 пикселей. Оно сохранено в памяти как несжатый растровый файл, и его объём составляет 24 Кбайт. Определите, сколько цветов содержит палитра этого изображения.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <ol>
+                                            <li>Находим количество пикселей: k = 128 × 128 = 16384 пикселя</li>
+                                            <li>Переводим объём в биты: I = 24 Кбайт = 24 × 1024 × 8 = 196608 бит</li>
+                                            <li>Находим глубину цвета: i = I / k = 196608 / 16384 = 12 бит</li>
+                                            <li>Находим количество цветов: N = 2<sup>i</sup> = 2<sup>12</sup> = 4096</li>
+                                        </ol>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> палитра содержит 4096 цветов.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 3: Кодирование звука -->
+                        <div class="lesson" id="coding-lesson-3">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-volume-up"></i> Кодирование звука</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Дискретизация</span>
+                                    <span class="tag">Частота</span>
+                                    <span class="tag">Глубина кодирования</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <p><strong>Дискретизация</strong> — процесс превращения аналогового вида информации в набор отдельных дискретных значений.</p>
+                                
+                                <h4>Основные понятия</h4>
+                                <div class="params-grid">
+                                    <div class="param-card">
+                                        <div class="param-icon">
+                                            <i class="fas fa-wave-square"></i>
+                                        </div>
+                                        <h5>Интенсивность</h5>
+                                        <p>Определяет громкость звука</p>
+                                    </div>
+                                    
+                                    <div class="param-card">
+                                        <div class="param-icon">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                        </div>
+                                        <h5>Частота</h5>
+                                        <p>Количество колебаний в секунду (Гц)</p>
+                                    </div>
+                                    
+                                    <div class="param-card">
+                                        <div class="param-icon">
+                                            <i class="fas fa-hearing"></i>
+                                        </div>
+                                        <h5>Диапазон слуха</h5>
+                                        <p>20 Гц — 20 000 Гц</p>
+                                    </div>
+                                </div>
+                                
+                                <h4>Формула объёма звукового файла</h4>
+                                <div class="formula-box">
+                                    <h5><i class="fas fa-calculator"></i> Объём звукового файла</h5>
+                                    <div class="formula">I = V × i × t × n</div>
+                                    <p>где I — объём (бит), V — частота дискретизации (Гц), i — глубина кодирования (бит), t — время (с), n — количество каналов (1 — моно, 2 — стерео)</p>
+                                </div>
+                                
+                                <h4>Пример задачи</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Звуковая дорожка длительностью 10 секунд записана в формате моно с глубиной кодирования 16 бит. Её объём составляет 160 Кбайт. Определите, с какой частотой дискретизации был записан этот звук.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <ol>
+                                            <li>Переводим объём в биты: I = 160 Кбайт = 160 × 1024 × 8 = 1310720 бит</li>
+                                            <li>Из формулы I = V × i × t × n выражаем V: V = I / (i × t × n)</li>
+                                            <li>Подставляем значения: V = 1310720 / (16 × 10 × 1) = 8192 Гц</li>
+                                        </ol>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> частота дискретизации равна 8192 Гц.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 4: Стандарты и форматы -->
+                        <div class="lesson" id="coding-lesson-4">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-file-signature"></i> Стандарты и форматы кодирования</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">ASCII</span>
+                                    <span class="tag">Unicode</span>
+                                    <span class="tag">КОИ-7</span>
+                                    <span class="tag">КОИ-8</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Стандарты кодирования текста</h4>
+                                <div class="standards-grid">
+                                    <div class="standard-card">
+                                        <div class="standard-icon ascii">
+                                            <i class="fas fa-language"></i>
+                                        </div>
+                                        <h5>ASCII</h5>
+                                        <p>American Standard Code for Information Interchange. Каждый символ кодируется 7 битами.</p>
+                                    </div>
+                                    
+                                    <div class="standard-card">
+                                        <div class="standard-icon unicode">
+                                            <i class="fas fa-globe"></i>
+                                        </div>
+                                        <h5>Unicode</h5>
+                                        <p>Стандарт кодирования символов, включающий знаки почти всех письменных языков мира.</p>
+                                    </div>
+                                    
+                                    <div class="standard-card">
+                                        <div class="standard-icon koi">
+                                            <i class="fas fa-keyboard"></i>
+                                        </div>
+                                        <h5>КОИ-7 и КОИ-8</h5>
+                                        <p>Код обмена информацией. КОИ-7 использует 7 бит, КОИ-8 — 8 бит на символ.</p>
+                                    </div>
+                                </div>
+                                
+                                <h4>Сравнительная таблица стандартов</h4>
+                                <div class="table-container">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Стандарт</th>
+                                                <th>Бит на символ</th>
+                                                <th>Мощность алфавита</th>
+                                                <th>Особенности</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>ASCII</td>
+                                                <td>7</td>
+                                                <td>128</td>
+                                                <td>Латинский алфавит, цифры, спецсимволы</td>
+                                            </tr>
+                                            <tr>
+                                                <td>КОИ-7</td>
+                                                <td>7</td>
+                                                <td>128</td>
+                                                <td>Русские буквы, совместимость с ASCII</td>
+                                            </tr>
+                                            <tr>
+                                                <td>КОИ-8</td>
+                                                <td>8</td>
+                                                <td>256</td>
+                                                <td>Расширенный набор символов</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Unicode (UTF-8)</td>
+                                                <td>8-32</td>
+                                                <td>1 114 112</td>
+                                                <td>Все письменные языки мира</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <h4>Форматы файлов</h4>
+                                <div class="formats-grid">
+                                    <div class="format-card">
+                                        <div class="format-icon">
+                                            <i class="fas fa-file-image"></i>
+                                        </div>
+                                        <h5>Изображения</h5>
+                                        <p>BMP, JPEG, PNG, GIF — разные алгоритмы сжатия и качество</p>
+                                    </div>
+                                    
+                                    <div class="format-card">
+                                        <div class="format-icon">
+                                            <i class="fas fa-file-audio"></i>
+                                        </div>
+                                        <h5>Звук</h5>
+                                        <p>WAV (без сжатия), MP3 (сжатие с потерями), FLAC (сжатие без потерь)</p>
+                                    </div>
+                                    
+                                    <div class="format-card">
+                                        <div class="format-icon">
+                                            <i class="fas fa-file-video"></i>
+                                        </div>
+                                        <h5>Видео</h5>
+                                        <p>AVI, MP4, MKV — контейнеры для аудио и видеоданных</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- РАЗДЕЛ СИСТЕМ СЧИСЛЕНИЯ -->
+        <section class="content-section" id="systems-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-calculator"></i> Системы счисления</h2>
+                    <p class="section-description">Двоичная, восьмеричная, шестнадцатеричная системы. Переводы между системами, арифметические операции, дробные числа.</p>
+                </div>
+
+                <div class="lessons-container">
+                    <!-- Сайдбар с уроками -->
+                    <div class="lesson-sidebar">
+                        <div class="lesson-nav">
+                            <div class="lesson-nav-item active" onclick="showLesson('systems', 1)">
+                                <span class="lesson-number">Урок 1</span>
+                                <h4>Основные понятия</h4>
+                                <p>Позиционные и непозиционные СС</p>
+                                <div class="lesson-meta">Теория + примеры</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('systems', 2)">
+                                <span class="lesson-number">Урок 2</span>
+                                <h4>Переводы из 10-ой СС</h4>
+                                <p>Метод деления с остатком</p>
+                                <div class="lesson-meta">1 задача с решением</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('systems', 3)">
+                                <span class="lesson-number">Урок 3</span>
+                                <h4>Переводы в 10-ую СС</h4>
+                                <p>Разложение по степеням основания</p>
+                                <div class="lesson-meta">1 задача с решением</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('systems', 4)">
+                                <span class="lesson-number">Урок 4</span>
+                                <h4>Переводы в кратные СС</h4>
+                                <p>2↔8, 2↔16, группировка</p>
+                                <div class="lesson-meta">2 задачи с решениями</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('systems', 5)">
+                                <span class="lesson-number">Урок 5</span>
+                                <h4>Переводы дробных чисел</h4>
+                                <p>Целая и дробная часть</p>
+                                <div class="lesson-meta">2 задачи с решениями</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('systems', 6)">
+                                <span class="lesson-number">Урок 6</span>
+                                <h4>Арифметические операции</h4>
+                                <p>Сложение, вычитание, умножение</p>
+                                <div class="lesson-meta">2 задачи с решениями</div>
+                            </div>
+                        </div>
+                        
+                        <div class="lesson-actions">
+                            <a href="practice.html" class="btn btn-outline btn-block">
+                                <i class="fas fa-tasks"></i> Решить задачи по теме
+                            </a>
+                            <a href="test.html" class="btn btn-primary btn-block" onclick="startTest('systems')">
+                                <i class="fas fa-clipboard-check"></i> Пройти тест
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Контент уроков -->
+                    <div class="lesson-content">
+                        <!-- Урок 1: Основные понятия -->
+                        <div class="lesson active" id="systems-lesson-1">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-info-circle"></i> Основные понятия систем счисления</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Позиционные</span>
+                                    <span class="tag">Непозиционные</span>
+                                    <span class="tag">Основание</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <p><strong>Система счисления</strong> — это математический язык, в котором используются символы для записи чисел по определённым правилам.</p>
+                                
+                                <h4>Непозиционные системы счисления</h4>
+                                <div class="disadvantages">
+                                    <div class="disadvantage">
+                                        <i class="fas fa-times-circle"></i>
+                                        <div>
+                                            <h5>Пример: Римская система</h5>
+                                            <p>В римской системе символ X всегда обозначает 10, независимо от положения: XVI = 16, LX = 60.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="disadvantage">
+                                        <i class="fas fa-times-circle"></i>
+                                        <div>
+                                            <h5>Недостатки</h5>
+                                            <p>Сложность арифметических действий, громоздкость записи больших чисел.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Позиционные системы счисления</h4>
+                                <div class="advantages">
+                                    <div class="advantage">
+                                        <i class="fas fa-check-circle"></i>
+                                        <div>
+                                            <h5>Основание системы</h5>
+                                            <p>Значение цифры определяется её положением в числе и основанием системы.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="advantage">
+                                        <i class="fas fa-check-circle"></i>
+                                        <div>
+                                            <h5>Примеры</h5>
+                                            <p>Десятичная (основание 10), двоичная (основание 2), восьмеричная (8), шестнадцатеричная (16).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Основные позиционные системы</h4>
+                                <div class="table-container">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Система</th>
+                                                <th>Основание</th>
+                                                <th>Цифры</th>
+                                                <th>Применение</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Двоичная</td>
+                                                <td>2</td>
+                                                <td>0, 1</td>
+                                                <td>Компьютерная техника</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Восьмеричная</td>
+                                                <td>8</td>
+                                                <td>0-7</td>
+                                                <td>Исторически в программировании</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Десятичная</td>
+                                                <td>10</td>
+                                                <td>0-9</td>
+                                                <td>Повседневная жизнь</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Шестнадцатеричная</td>
+                                                <td>16</td>
+                                                <td>0-9, A-F</td>
+                                                <td>Низкоуровневое программирование</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <h4>Позиционный принцип</h4>
+                                <p>Число 567 в десятичной системе можно разложить:</p>
+                                <div class="formula-box">
+                                    <div class="formula">5 × 10² + 6 × 10¹ + 7 × 10⁰ = 500 + 60 + 7</div>
+                                </div>
+                                
+                                <p>Аналогично в двоичной системе число 1011₂:</p>
+                                <div class="formula-box">
+                                    <div class="formula">1 × 2³ + 0 × 2² + 1 × 2¹ + 1 × 2⁰ = 8 + 0 + 2 + 1 = 11₁₀</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 2: Переводы из 10-ой СС -->
+                        <div class="lesson" id="systems-lesson-2">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-exchange-alt"></i> Переводы из 10-ой системы счисления</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Деление с остатком</span>
+                                    <span class="tag">Алгоритм перевода</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Алгоритм перевода из 10-ой СС в другую</h4>
+                                <div class="solution-steps">
+                                    <div class="step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h5>Делим исходное число на основание новой системы</h5>
+                                            <p>Записываем остаток от деления.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h5>Повторяем с частным</h5>
+                                            <p>Делим полученное частное на основание системы, записываем остаток.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h5>Продолжаем до нуля</h5>
+                                            <p>Повторяем, пока частное не станет равным 0.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h5>Записываем результат</h5>
+                                            <p>Остатки записываем в обратном порядке.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Пример 1: 85₁₀ → двоичная система</h4>
+                                <div class="conversion-steps">
+                                    <div class="step">
+                                        <span class="step-number">1.</span>
+                                        <span>85 ÷ 2 = 42 (остаток 1)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">2.</span>
+                                        <span>42 ÷ 2 = 21 (остаток 0)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">3.</span>
+                                        <span>21 ÷ 2 = 10 (остаток 1)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">4.</span>
+                                        <span>10 ÷ 2 = 5 (остаток 0)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">5.</span>
+                                        <span>5 ÷ 2 = 2 (остаток 1)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">6.</span>
+                                        <span>2 ÷ 2 = 1 (остаток 0)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">7.</span>
+                                        <span>1 ÷ 2 = 0 (остаток 1)</span>
+                                    </div>
+                                </div>
+                                
+                                <p>Остатки снизу вверх: 1010101</p>
+                                <div class="answer">
+                                    <p><strong>Ответ:</strong> 85₁₀ = 1010101₂</p>
+                                </div>
+                                
+                                <h4>Пример 2: 95₁₀ → шестнадцатеричная система</h4>
+                                <div class="conversion-steps">
+                                    <div class="step">
+                                        <span class="step-number">1.</span>
+                                        <span>95 ÷ 16 = 5 (остаток F)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">2.</span>
+                                        <span>5 ÷ 16 = 0 (остаток 5)</span>
+                                    </div>
+                                </div>
+                                
+                                <p>Остатки снизу вверх: 5F</p>
+                                <div class="answer">
+                                    <p><strong>Ответ:</strong> 95₁₀ = 5F₁₆</p>
+                                </div>
+                                
+                                <h4>Задача с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Переведите число 173₁₀ в двоичную систему счисления.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="conversion-steps">
+                                            <div class="step">
+                                                <span class="step-number">1.</span>
+                                                <span>173 ÷ 2 = 86 (остаток 1)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">2.</span>
+                                                <span>86 ÷ 2 = 43 (остаток 0)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">3.</span>
+                                                <span>43 ÷ 2 = 21 (остаток 1)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">4.</span>
+                                                <span>21 ÷ 2 = 10 (остаток 1)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">5.</span>
+                                                <span>10 ÷ 2 = 5 (остаток 0)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">6.</span>
+                                                <span>5 ÷ 2 = 2 (остаток 1)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">7.</span>
+                                                <span>2 ÷ 2 = 1 (остаток 0)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">8.</span>
+                                                <span>1 ÷ 2 = 0 (остаток 1)</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <p>Остатки снизу вверх: 10101101</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 173₁₀ = 10101101₂</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 3: Переводы в 10-ую СС -->
+                        <div class="lesson" id="systems-lesson-3">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-exchange-alt"></i> Переводы в 10-ую систему счисления</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Разложение по степеням</span>
+                                    <span class="tag">Позиционный принцип</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Алгоритм перевода в 10-ую СС</h4>
+                                <div class="solution-steps">
+                                    <div class="step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h5>Нумеруем разряды справа налево</h5>
+                                            <p>Начинаем с нуля для младшего разряда.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h5>Умножаем каждую цифру на основание в степени разряда</h5>
+                                            <p>Основание возводится в степень номера разряда.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h5>Складываем результаты</h5>
+                                            <p>Сумма всех произведений даст число в 10-ой системе.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Пример 1: 1010101₂ → десятичная система</h4>
+                                <p>Разряды (справа налево): 6 5 4 3 2 1 0</p>
+                                
+                                <div class="formula-box">
+                                    <div class="formula">1×2⁶ + 0×2⁵ + 1×2⁴ + 0×2³ + 1×2² + 0×2¹ + 1×2⁰</div>
+                                    <p>= 64 + 0 + 16 + 0 + 4 + 0 + 1 = 85₁₀</p>
+                                </div>
+                                
+                                <h4>Пример 2: AВ₁₆ → десятичная система</h4>
+                                <p>A = 10, B = 11</p>
+                                
+                                <div class="formula-box">
+                                    <div class="formula">10×16¹ + 11×16⁰</div>
+                                    <p>= 160 + 11 = 171₁₀</p>
+                                </div>
+                                
+                                <h4>Задача с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Переведите число 101101₂ в десятичную систему счисления.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <p>Разряды (справа налево): 5 4 3 2 1 0</p>
+                                        
+                                        <div class="formula-box">
+                                            <div class="formula">1×2⁵ + 0×2⁴ + 1×2³ + 1×2² + 0×2¹ + 1×2⁰</div>
+                                            <p>= 32 + 0 + 8 + 4 + 0 + 1 = 45₁₀</p>
+                                        </div>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 101101₂ = 45₁₀</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 4: Переводы в кратные СС -->
+                        <div class="lesson" id="systems-lesson-4">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-exchange-alt"></i> Переводы в кратные системы счисления</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">2↔8</span>
+                                    <span class="tag">2↔16</span>
+                                    <span class="tag">Группировка</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Особенности кратных систем</h4>
+                                <p>Переводы можно осуществлять только между системами, в которых основание одной СС является степенью основания другой:</p>
+                                <ul>
+                                    <li>2 ↔ 8 (2³ = 8)</li>
+                                    <li>2 ↔ 16 (2⁴ = 16)</li>
+                                </ul>
+                                
+                                <h4>Алгоритм перевода 2 → 8</h4>
+                                <div class="solution-steps">
+                                    <div class="step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h5>Разбиваем на группы по 3 цифры</h5>
+                                            <p>От запятой влево (для целой части) и вправо (для дробной).</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h5>Дополняем нулями при необходимости</h5>
+                                            <p>Если в последней группе меньше 3 цифр, добавляем нули слева.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h5>Переводим каждую группу в 8-ую цифру</h5>
+                                            <p>Используем таблицу соответствия.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Пример: 1101101₂ → восьмеричная система</h4>
+                                <p>Разбиваем на группы по 3: <strong>001 101 101</strong> (первая группа дополнена нулями)</p>
+                                
+                                <div class="conversion-table">
+                                    <div class="conversion-row">
+                                        <span>001₂</span>
+                                        <span>= 1₈</span>
+                                    </div>
+                                    <div class="conversion-row">
+                                        <span>101₂</span>
+                                        <span>= 5₈</span>
+                                    </div>
+                                    <div class="conversion-row">
+                                        <span>101₂</span>
+                                        <span>= 5₈</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="answer">
+                                    <p><strong>Ответ:</strong> 1101101₂ = 155₈</p>
+                                </div>
+                                
+                                <h4>Алгоритм перевода 8 → 2</h4>
+                                <p>Каждую 8-ую цифру заменяем соответствующей двоичной триадой (3 цифры).</p>
+                                
+                                <h4>Задача 1 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Переведите число 100011010111₂ в шестнадцатеричную систему счисления.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <p>Разбиваем на группы по 4: <strong>1000 1101 0111</strong></p>
+                                        
+                                        <div class="conversion-table">
+                                            <div class="conversion-row">
+                                                <span>1000₂</span>
+                                                <span>= 8₁₀</span>
+                                                <span>= 8₁₆</span>
+                                            </div>
+                                            <div class="conversion-row">
+                                                <span>1101₂</span>
+                                                <span>= 13₁₀</span>
+                                                <span>= D₁₆</span>
+                                            </div>
+                                            <div class="conversion-row">
+                                                <span>0111₂</span>
+                                                <span>= 7₁₀</span>
+                                                <span>= 7₁₆</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 100011010111₂ = 8D7₁₆</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Задача 2 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Переведите число A5F₁₆ в двоичную систему счисления.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <p>Каждую 16-ую цифру заменяем тетрадой (4 двоичные цифры):</p>
+                                        
+                                        <div class="conversion-table">
+                                            <div class="conversion-row">
+                                                <span>A₁₆</span>
+                                                <span>= 10₁₀</span>
+                                                <span>= 1010₂</span>
+                                            </div>
+                                            <div class="conversion-row">
+                                                <span>5₁₆</span>
+                                                <span>= 5₁₀</span>
+                                                <span>= 0101₂</span>
+                                            </div>
+                                            <div class="conversion-row">
+                                                <span>F₁₆</span>
+                                                <span>= 15₁₀</span>
+                                                <span>= 1111₂</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <p>Собираем: 1010 0101 1111</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> A5F₁₆ = 101001011111₂</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 5: Переводы дробных чисел -->
+                        <div class="lesson" id="systems-lesson-5">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-divide"></i> Переводы дробных чисел</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Дробная часть</span>
+                                    <span class="tag">Метод умножения</span>
+                                    <span class="tag">Точность</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Алгоритм перевода дробной части из 10-ой СС</h4>
+                                <div class="solution-steps">
+                                    <div class="step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h5>Умножаем дробную часть на основание новой системы</h5>
+                                            <p>Записываем целую часть произведения.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h5>Берём дробную часть полученного произведения</h5>
+                                            <p>Снова умножаем на основание системы.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h5>Повторяем до нужной точности</h5>
+                                            <p>Пока дробная часть не станет 0 или не достигнем требуемой точности.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h5>Записываем целые части по порядку</h5>
+                                            <p>После запятой в новой системе.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Пример 1: 0,625₁₀ → двоичная система</h4>
+                                <div class="conversion-steps">
+                                    <div class="step">
+                                        <span class="step-number">1.</span>
+                                        <span>0,625 × 2 = 1,25 (записываем 1, берём 0,25)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">2.</span>
+                                        <span>0,25 × 2 = 0,5 (записываем 0, берём 0,5)</span>
+                                    </div>
+                                    <div class="step">
+                                        <span class="step-number">3.</span>
+                                        <span>0,5 × 2 = 1,0 (записываем 1, дробная часть 0 — конец)</span>
+                                    </div>
+                                </div>
+                                
+                                <p>Целые части: 1, 0, 1</p>
+                                <div class="answer">
+                                    <p><strong>Ответ:</strong> 0,625₁₀ = 0,101₂</p>
+                                </div>
+                                
+                                <h4>Задача 1 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Переведите число 0,625₁₀ в двоичную систему счисления.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="conversion-steps">
+                                            <div class="step">
+                                                <span class="step-number">1.</span>
+                                                <span>0,625 × 2 = 1,25 (целая часть 1)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">2.</span>
+                                                <span>0,25 × 2 = 0,5 (целая часть 0)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">3.</span>
+                                                <span>0,5 × 2 = 1,0 (целая часть 1)</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <p>Целые части по порядку: 0,101</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 0,625₁₀ = 0,101₂</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Задача 2 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Переведите число 0,7₁₀ в двоичную систему с точностью до 5 знаков после запятой.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="conversion-steps">
+                                            <div class="step">
+                                                <span class="step-number">1.</span>
+                                                <span>0,7 × 2 = 1,4 (записываем 1, берём 0,4)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">2.</span>
+                                                <span>0,4 × 2 = 0,8 (записываем 0, берём 0,8)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">3.</span>
+                                                <span>0,8 × 2 = 1,6 (записываем 1, берём 0,6)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">4.</span>
+                                                <span>0,6 × 2 = 1,2 (записываем 1, берём 0,2)</span>
+                                            </div>
+                                            <div class="step">
+                                                <span class="step-number">5.</span>
+                                                <span>0,2 × 2 = 0,4 (записываем 0)</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <p>Целые части: 1, 0, 1, 1, 0</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 0,7₁₀ ≈ 0,10110₂ (с точностью до 5 знаков)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Перевод дробной части в 10-ую систему</h4>
+                                <p>Чтобы перевести дробное число в 10-ую систему:</p>
+                                <div class="formula-box">
+                                    <div class="formula">0,1011₂ = 1×2⁻¹ + 0×2⁻² + 1×2⁻³ + 1×2⁻⁴</div>
+                                    <p>= 0,5 + 0 + 0,125 + 0,0625 = 0,6875₁₀</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 6: Арифметические операции -->
+                        <div class="lesson" id="systems-lesson-6">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-calculator"></i> Арифметические операции в различных СС</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Сложение</span>
+                                    <span class="tag">Вычитание</span>
+                                    <span class="tag">Умножение</span>
+                                    <span class="tag">Деление</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Сложение в двоичной системе</h4>
+                                <p>Правила: 0+0=0, 0+1=1, 1+0=1, 1+1=10 (пишем 0, переносим 1).</p>
+                                
+                                <h4>Пример 1: 1011₂ + 1101₂</h4>
+                                <div class="binary-addition">
+<pre>
+  1011
++ 1101
+------
+ 11000
+</pre>
+                                </div>
+                                
+                                <p>Проверка: 1011₂ = 11₁₀, 1101₂ = 13₁₀, 11+13=24₁₀, 24₁₀ = 11000₂ ✓</p>
+                                
+                                <h4>Вычитание в двоичной системе</h4>
+                                <p>При вычитании, если цифра уменьшаемого меньше цифры вычитаемого, занимаем единицу из старшего разряда (она равна 2 в двоичной системе).</p>
+                                
+                                <h4>Задача 1 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Выполните сложение двоичных чисел: 1101101₂ + 1011011₂.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="binary-addition">
+<pre>
+   1101101
++  1011011
+  ---------
+  11001000
+</pre>
+                                        </div>
+                                        
+                                        <p>Проверка в десятичной системе:</p>
+                                        <p>1101101₂ = 109₁₀, 1011011₂ = 91₁₀, 109+91=200₁₀</p>
+                                        <p>200₁₀ = 11001000₂ ✓</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 1101101₂ + 1011011₂ = 11001000₂</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Умножение в двоичной системе</h4>
+                                <p>Умножение выполняется аналогично десятичной системе.</p>
+                                
+                                <h4>Пример 2: 101₂ × 11₂</h4>
+                                <div class="binary-addition">
+<pre>
+    101
+×    11
+-------
+    101
++  101
+-------
+   1111
+</pre>
+                                </div>
+                                
+                                <h4>Задача 2 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Выполните вычитание в восьмеричной системе: 777₈ - 666₈.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="binary-addition">
+<pre>
+   777
+-  666
+  -----
+   111
+</pre>
+                                        </div>
+                                        
+                                        <p>Проверка в десятичной системе:</p>
+                                        <p>777₈ = 511₁₀, 666₈ = 438₁₀, 511-438=73₁₀</p>
+                                        <p>73₁₀ = 111₈ ✓</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> 777₈ - 666₈ = 111₈</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Деление в двоичной системе</h4>
+                                <p>Деление выполняется по алгоритму, аналогичному десятичному.</p>
+                                
+                                <h4>Пример 3: 1111₂ ÷ 101₂</h4>
+                                <div class="binary-addition">
+<pre>
+ 1111 | 101
+-101  ----
+----   11₂
+  101
+- 101
+ ----
+    0
+</pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- РАЗДЕЛ ЛОГИКИ -->
+        <section class="content-section" id="logic-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-brain"></i> Логика в информатике</h2>
+                    <p class="section-description">Логические операции, таблицы истинности, законы алгебры логики. Применение в программировании и решении задач.</p>
+                </div>
+
+                <div class="lessons-container">
+                    <!-- Сайдбар с уроками -->
+                    <div class="lesson-sidebar">
+                        <div class="lesson-nav">
+                            <div class="lesson-nav-item active" onclick="showLesson('logic', 1)">
+                                <span class="lesson-number">Урок 1</span>
+                                <h4>Логические операции</h4>
+                                <p>И, ИЛИ, НЕ, импликация, эквивалентность</p>
+                                <div class="lesson-meta">Таблицы истинности</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('logic', 2)">
+                                <span class="lesson-number">Урок 2</span>
+                                <h4>Законы алгебры логики</h4>
+                                <p>Законы де Моргана, дистрибутивности</p>
+                                <div class="lesson-meta">Упрощение выражений</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('logic', 3)">
+                                <span class="lesson-number">Урок 3</span>
+                                <h4>Таблицы истинности</h4>
+                                <p>Построение и анализ</p>
+                                <div class="lesson-meta">2 задачи с решениями</div>
+                            </div>
+                            
+                            <div class="lesson-nav-item" onclick="showLesson('logic', 4)">
+                                <span class="lesson-number">Урок 4</span>
+                                <h4>Решение задач с программированием</h4>
+                                <p>Python для перебора комбинаций</p>
+                                <div class="lesson-meta">1 задача с кодом</div>
+                            </div>
+                        </div>
+                        
+                        <div class="lesson-actions">
+                            <a href="practice.html" class="btn btn-outline btn-block">
+                                <i class="fas fa-tasks"></i> Решить задачи по теме
+                            </a>
+                            <a href="test.html" class="btn btn-primary btn-block" onclick="startTest('logic')">
+                                <i class="fas fa-clipboard-check"></i> Пройти тест
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Контент уроков -->
+                    <div class="lesson-content">
+                        <!-- Урок 1: Логические операции -->
+                        <div class="lesson active" id="logic-lesson-1">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-project-diagram"></i> Логические операции и таблицы истинности</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Конъюнкция</span>
+                                    <span class="tag">Дизъюнкция</span>
+                                    <span class="tag">Отрицание</span>
+                                    <span class="tag">Импликация</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <p><strong>Логика в информатике</strong> — это раздел, изучающий формальные законы мышления и методы построения правильных рассуждений. Основой является математическая (булева) логика, которая оперирует с высказываниями, могущими принимать одно из двух значений: истина (1, TRUE) или ложь (0, FALSE).</p>
+                                
+                                <h4>1. Конъюнкция (логическое И, AND, ∧)</h4>
+                                <div class="operation-card">
+                                    <div class="operation-header">
+                                        <div class="operation-icon">
+                                            <i class="fas fa-android"></i>
+                                        </div>
+                                        <div class="operation-title">
+                                            <h5>Конъюнкция</h5>
+                                            <p>Результат истинен только тогда, когда оба операнда истинны.</p>
+                                        </div>
+                                    </div>
+                                    <div class="operation-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>A</th>
+                                                    <th>B</th>
+                                                    <th>A ∧ B</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td>0</td><td>0</td><td>0</td></tr>
+                                                <tr><td>0</td><td>1</td><td>0</td></tr>
+                                                <tr><td>1</td><td>0</td><td>0</td></tr>
+                                                <tr><td>1</td><td>1</td><td>1</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                
+                                <h4>2. Дизъюнкция (логическое ИЛИ, OR, ∨)</h4>
+                                <div class="operation-card">
+                                    <div class="operation-header">
+                                        <div class="operation-icon">
+                                            <i class="fas fa-infinity"></i>
+                                        </div>
+                                        <div class="operation-title">
+                                            <h5>Дизъюнкция</h5>
+                                            <p>Результат истинен, если истинен хотя бы один операнд.</p>
+                                        </div>
+                                    </div>
+                                    <div class="operation-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>A</th>
+                                                    <th>B</th>
+                                                    <th>A ∨ B</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td>0</td><td>0</td><td>0</td></tr>
+                                                <tr><td>0</td><td>1</td><td>1</td></tr>
+                                                <tr><td>1</td><td>0</td><td>1</td></tr>
+                                                <tr><td>1</td><td>1</td><td>1</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                
+                                <h4>3. Отрицание (логическое НЕ, NOT, ¬)</h4>
+                                <div class="operation-card">
+                                    <div class="operation-header">
+                                        <div class="operation-icon">
+                                            <i class="fas fa-not-equal"></i>
+                                        </div>
+                                        <div class="operation-title">
+                                            <h5>Отрицание</h5>
+                                            <p>Инвертирует значение операнда.</p>
+                                        </div>
+                                    </div>
+                                    <div class="operation-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>A</th>
+                                                    <th>¬A</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td>0</td><td>1</td></tr>
+                                                <tr><td>1</td><td>0</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                
+                                <h4>4. Импликация (следование, →, "если А, то В")</h4>
+                                <div class="operation-card">
+                                    <div class="operation-header">
+                                        <div class="operation-icon">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </div>
+                                        <div class="operation-title">
+                                            <h5>Импликация</h5>
+                                            <p>Ложна только в одном случае: когда из истины (А=1) следует ложь (В=0).</p>
+                                        </div>
+                                    </div>
+                                    <div class="operation-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>A</th>
+                                                    <th>B</th>
+                                                    <th>A → B</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td>0</td><td>0</td><td>1</td></tr>
+                                                <tr><td>0</td><td>1</td><td>1</td></tr>
+                                                <tr><td>1</td><td>0</td><td>0</td></tr>
+                                                <tr><td>1</td><td>1</td><td>1</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                
+                                <h4>5. Эквивалентность (равнозначность, ↔, "тогда и только тогда")</h4>
+                                <div class="operation-card">
+                                    <div class="operation-header">
+                                        <div class="operation-icon">
+                                            <i class="fas fa-equals"></i>
+                                        </div>
+                                        <div class="operation-title">
+                                            <h5>Эквивалентность</h5>
+                                            <p>Истинна, когда значения операндов совпадают.</p>
+                                        </div>
+                                    </div>
+                                    <div class="operation-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>A</th>
+                                                    <th>B</th>
+                                                    <th>A ↔ B</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td>0</td><td>0</td><td>1</td></tr>
+                                                <tr><td>0</td><td>1</td><td>0</td></tr>
+                                                <tr><td>1</td><td>0</td><td>0</td></tr>
+                                                <tr><td>1</td><td>1</td><td>1</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 2: Законы алгебры логики -->
+                        <div class="lesson" id="logic-lesson-2">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-balance-scale"></i> Законы алгебры логики</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Законы де Моргана</span>
+                                    <span class="tag">Дистрибутивность</span>
+                                    <span class="tag">Упрощение</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Основные законы алгебры логики</h4>
+                                
+                                <div class="table-container">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Название закона</th>
+                                                <th>Формула</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Коммутативность (переместительный)</td>
+                                                <td>A ∧ B = B ∧ A<br>A ∨ B = B ∨ A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Ассоциативность (сочетательный)</td>
+                                                <td>(A ∧ B) ∧ C = A ∧ (B ∧ C)<br>(A ∨ B) ∨ C = A ∨ (B ∨ C)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Дистрибутивность (распределительный)</td>
+                                                <td>A ∧ (B ∨ C) = (A ∧ B) ∨ (A ∧ C)<br>A ∨ (B ∧ C) = (A ∨ B) ∧ (A ∨ C)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Идемпотентность</td>
+                                                <td>A ∧ A = A<br>A ∨ A = A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Законы де Моргана</td>
+                                                <td>¬(A ∧ B) = ¬A ∨ ¬B<br>¬(A ∨ B) = ¬A ∧ ¬B</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Законы поглощения</td>
+                                                <td>A ∨ (A ∧ B) = A<br>A ∧ (A ∨ B) = A</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Законы исключения</td>
+                                                <td>A ∨ ¬A = 1 (исключённого третьего)<br>A ∧ ¬A = 0 (противоречия)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Законы констант</td>
+                                                <td>A ∨ 0 = A<br>A ∧ 1 = A<br>A ∨ 1 = 1<br>A ∧ 0 = 0</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Двойное отрицание</td>
+                                                <td>¬(¬A) = A</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <h4>Пример: Упрощение выражения (A → B) ∧ (B → A)</h4>
+                                <div class="solution-steps">
+                                    <div class="step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-content">
+                                            <h5>Заменим импликации</h5>
+                                            <p>A → B = ¬A ∨ B<br>B → A = ¬B ∨ A</p>
+                                            <p>Получаем: (¬A ∨ B) ∧ (¬B ∨ A)</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-content">
+                                            <h5>Применим дистрибутивный закон</h5>
+                                            <p>(¬A ∨ B) ∧ (¬B ∨ A) = (¬A ∧ ¬B) ∨ (¬A ∧ A) ∨ (B ∧ ¬B) ∨ (B ∧ A)</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-content">
+                                            <h5>Упростим противоречия</h5>
+                                            <p>¬A ∧ A = 0<br>B ∧ ¬B = 0</p>
+                                            <p>Получаем: (¬A ∧ ¬B) ∨ 0 ∨ 0 ∨ (A ∧ B)</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="step">
+                                        <div class="step-number">4</div>
+                                        <div class="step-content">
+                                            <h5>Упростим дальше</h5>
+                                            <p>(¬A ∧ ¬B) ∨ (A ∧ B) = A ↔ B (это определение эквивалентности)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="answer">
+                                    <p><strong>Ответ:</strong> (A → B) ∧ (B → A) = A ↔ B (эквивалентность)</p>
+                                </div>
+                                
+                                <h4>Пример задачи</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Чему равно ¬(A ∧ B) по закону де Моргана?</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <p>Первый закон де Моргана: ¬(A ∧ B) = ¬A ∨ ¬B</p>
+                                        <p>Второй закон де Моргана: ¬(A ∨ B) = ¬A ∧ ¬B</p>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> ¬(A ∧ B) = ¬A ∨ ¬B</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 3: Таблицы истинности -->
+                        <div class="lesson" id="logic-lesson-3">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-table"></i> Построение и анализ таблиц истинности</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Таблицы истинности</span>
+                                    <span class="tag">Анализ выражений</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Метод построения таблиц истинности</h4>
+                                <p>Для построения таблицы истинности для выражения с n переменными нужно:</p>
+                                <ol>
+                                    <li>Определить количество строк: 2<sup>n</sup></li>
+                                    <li>Записать все возможные комбинации значений переменных</li>
+                                    <li>Вычислить значение выражения для каждой комбинации</li>
+                                </ol>
+                                
+                                <h4>Пример 1: Построение таблицы для ¬(A ∧ B) → (A ∨ ¬B)</h4>
+                                <div class="truth-table">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>A</th>
+                                                <th>B</th>
+                                                <th>A ∧ B</th>
+                                                <th>¬(A ∧ B)</th>
+                                                <th>¬B</th>
+                                                <th>A ∨ ¬B</th>
+                                                <th>¬(A ∧ B) → (A ∨ ¬B)</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>0</td>
+                                                <td>0</td>
+                                                <td>0</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>0</td>
+                                                <td>1</td>
+                                                <td>0</td>
+                                                <td>1</td>
+                                                <td>0</td>
+                                                <td>0</td>
+                                                <td>0</td>
+                                            </tr>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>0</td>
+                                                <td>0</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                            </tr>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                                <td>0</td>
+                                                <td>0</td>
+                                                <td>1</td>
+                                                <td>1</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <p><strong>Анализ:</strong> Выражение ¬(A ∧ B) → (A ∨ ¬B) ложно только в одном случае: когда A=0, B=1.</p>
+                                
+                                <h4>Задача 1 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Постройте таблицу истинности для логического выражения: ¬(A ∧ B) → (A ∨ ¬B)</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="truth-table">
+                                            <table>
+                                                <thead>
+                                                    <tr>
+                                                        <th>A</th>
+                                                        <th>B</th>
+                                                        <th>A ∧ B</th>
+                                                        <th>¬(A ∧ B)</th>
+                                                        <th>¬B</th>
+                                                        <th>A ∨ ¬B</th>
+                                                        <th>¬(A ∧ B) → (A ∨ ¬B)</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        
+                                        <p><strong>Анализ:</strong> Выражение ложно только при A=0, B=1. В остальных случаях истинно.</p>
+                                    </div>
+                                </div>
+                                
+                                <h4>Задача 2 с решением</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Постройте таблицу истинности для выражения (A → B) ∧ (¬A ∨ B).</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение</h5>
+                                        <div class="truth-table">
+                                            <table>
+                                                <thead>
+                                                    <tr>
+                                                        <th>A</th>
+                                                        <th>B</th>
+                                                        <th>A → B</th>
+                                                        <th>¬A</th>
+                                                        <th>¬A ∨ B</th>
+                                                        <th>(A → B) ∧ (¬A ∨ B)</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                        <td>0</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                        <td>0</td>
+                                                        <td>1</td>
+                                                        <td>1</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        
+                                        <p><strong>Анализ:</strong> Выражение ложно только при A=1, B=0. В остальных случаях истинно.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Урок 4: Решение задач с программированием -->
+                        <div class="lesson" id="logic-lesson-4">
+                            <div class="lesson-header">
+                                <h3><i class="fas fa-code"></i> Решение логических задач с программированием</h3>
+                                <div class="lesson-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Перебор комбинаций</span>
+                                    <span class="tag">Программирование</span>
+                                </div>
+                            </div>
+                            
+                            <div class="lesson-body">
+                                <h4>Использование программирования для решения логических задач</h4>
+                                <p>Программирование позволяет автоматически перебрать все возможные комбинации значений переменных и вычислить значение логического выражения.</p>
+                                
+                                <h4>Пример задачи</h4>
+                                <div class="problem-box">
+                                    <h5><i class="fas fa-question-circle"></i> Задача</h5>
+                                    <p>Напишите программу на Python, которая находит все наборы значений переменных A, B, при которых выражение (A → B) ∧ (¬A ∨ B) истинно.</p>
+                                    
+                                    <div class="solution">
+                                        <h5 class="solution-title"><i class="fas fa-check-circle"></i> Решение (Python)</h5>
+                                        <div class="code-block">
+<pre><code># Программа для нахождения всех наборов значений переменных,
+# при которых выражение (A → B) ∧ (¬A ∨ B) истинно
+
+print("Наборы (A, B), при которых выражение (A → B) ∧ (¬A ∨ B) истинно:")
+print("=" * 50)
+print("A  B  |  Результат")
+print("-" * 50)
+
+# Счётчик истинных наборов
+true_count = 0
+
+# Перебираем все возможные значения A, B (0 или 1)
+for A in range(2):
+    for B in range(2):
+        # Вычисляем выражение (A → B) ∧ (¬A ∨ B)
+        result = (A<=B) and (not(A) or B)
+        if result == 1:
+            true_count+=1
+
+print("-" * 50)
+print(true_count)
+print("=" * 50)</code></pre>
+                                        </div>
+                                        
+                                        <h5>Результат выполнения программы:</h5>
+                                        <div class="output-block">
+<pre><code>Наборы (A, B), при которых выражение (A → B) ∧ (¬A ∨ B) истинно:
+==================================================
+A  B  |  Результат
+--------------------------------------------------
+0  0  True
+0  1  True
+1  0  False
+1  1  1
+--------------------------------------------------
+3
+==================================================</code></pre>
+                                        </div>
+                                        
+                                        <div class="answer">
+                                            <p><strong>Ответ:</strong> Выражение (A → B) ∧ (¬A ∨ B) истинно в 3 случаях из 4. Ложно только при A=1, B=0.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Альтернативное решение</h4>
+                                <p>Тот же результат можно получить с использованием более компактного кода:</p>
+                                
+                                <div class="code-block">
+<pre><code>print("a b rez")
+k = 0
+for a in range(2):
+    for b in range(2):
+        if (a <= b) and (not(a) or b) == 1:
+            k += 1
+        print(a, b, (a <= b) and (not(a) or b))
+print(k)</code></pre>
+                                </div>
+                                
+                                <h4>Вывод программы:</h4>
+                                <div class="output-block">
+<pre><code>a b rez
+0 0 1
+0 1 1
+1 0 0
+1 1 1
+3</code></pre>
+                                </div>
+                                
+                                <p><strong>Примечание:</strong> В Python выражение (a <= b) эквивалентно импликации A → B, так как импликация ложна только когда из 1 следует 0.</p>
+                                
+                                <h4>Применение в реальных задачах</h4>
+                                <div class="applications-list">
+                                    <div class="app-item">
+                                        <div class="app-icon">
+                                            <i class="fas fa-bug"></i>
+                                        </div>
+                                        <div class="app-content">
+                                            <h5>Тестирование логических схем</h5>
+                                            <p>Программы могут проверять корректность работы логических схем, перебирая все возможные входные сигналы.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="app-item">
+                                        <div class="app-icon">
+                                            <i class="fas fa-search"></i>
+                                        </div>
+                                        <div class="app-content">
+                                            <h5>Анализ логических выражений</h5>
+                                            <p>Автоматическое упрощение сложных логических выражений и поиск эквивалентных форм.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="app-item">
+                                        <div class="app-icon">
+                                            <i class="fas fa-cogs"></i>
+                                        </div>
+                                        <div class="app-content">
+                                            <h5>Проектирование алгоритмов</h5>
+                                            <p>Логика используется в условиях ветвления, циклах и других управляющих структурах программ.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- НАВИГАЦИЯ МЕЖДУ РАЗДЕЛАМИ -->
+        <section class="section-links" id="section-navigation">
+            <div class="container">
+                <div class="links-container">
+                    <!-- Заглушка для первого раздела (когда нет предыдущего) -->
+                    <div id="first-section-placeholder" class="section-link" style="display: none;">
+                        <i class="fas fa-home"></i>
+                        <div>
+                            <span>Начало учебника</span>
+                            <h4>Вы в первом разделе</h4>
+                        </div>
+                    </div>
+                    
+                    <!-- Предыдущий раздел (динамический) -->
+                    <div id="prev-section-link" class="section-link" style="display: none;">
+                        <i class="fas fa-arrow-left"></i>
+                        <div>
+                            <span>Предыдущий раздел</span>
+                            <h4 id="prev-section-title"></h4>
+                        </div>
+                    </div>
+                    
+                    <!-- Центральная кнопка (всегда видима) -->
+                    <a href="practice.html" class="section-link center">
+                        <i class="fas fa-tasks"></i>
+                        <div>
+                            <span>Перейти к практике</span>
+                            <h4>Решить задачи</h4>
+                        </div>
+                    </a>
+                    
+                    <!-- Следующий раздел (динамический) -->
+                    <div id="next-section-link" class="section-link" style="display: none;">
+                        <div>
+                            <span>Следующий раздел</span>
+                            <h4 id="next-section-title"></h4>
+                        </div>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    
+                    <!-- Заглушка для последнего раздела (когда нет следующего) -->
+                    <div id="last-section-placeholder" class="section-link" style="display: none;">
+                        <div>
+                            <span>Конец учебника</span>
+                            <h4>Вы в последнем разделе</h4>
+                        </div>
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <span class="logo">InfoCourse</span>
+                    <p>Образовательный ресурс по информатике. Теория, практика, тестирование в одном месте.</p>
+                    <div class="social-links">
+                        <a href="https://vk.com/school7birsk"><i class="fab fa-vk"></i></a>
+                        <a href="https://t.me/durov_russia"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.youtube.com/watch?v=qjPH9njnaVU"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Разделы учебника</h4>
+                    <ul>
+                        <li><a href="#" onclick="showSection('coding'); updateSectionNavigation('coding');">Кодирование информации</a></li>
+                        <li><a href="#" onclick="showSection('systems'); updateSectionNavigation('systems');">Системы счисления</a></li>
+                        <li><a href="#" onclick="showSection('logic'); updateSectionNavigation('logic');">Логика в информатике</a></li>
+                        <li><a href="practice.html">Практические задачи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="content.html">Учебник</a></li>
+                        <li><a href="test.html">Тесты</a></li>
+                        <li><a href="practice.html">Практика</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Помощь</h4>
+                    <p>Затрудняетесь с материалом? Попробуйте решить задачи по теме или пройти тест.</p>
+                    <p><i class="fas fa-envelope"></i> kolokolov.mih@yandex.ru</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Учебный курс по информатике. Все материалы защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Функция для переключения разделов
+        function showSection(sectionId) {
+            // Скрываем все разделы
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Убираем активность у всех вкладок
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Показываем выбранный раздел
+            document.getElementById(sectionId + '-section').classList.add('active');
+            
+            // Активируем соответствующую вкладку
+            const activeTab = document.querySelector(`.tab[onclick="showSection('${sectionId}')"]`);
+            if (activeTab) {
+                activeTab.classList.add('active');
+            }
+            
+            // Показываем первый урок выбранного раздела
+            showLesson(sectionId, 1);
+            
+            // Прокручиваем к началу раздела
+            document.getElementById(sectionId + '-section').scrollIntoView({behavior: 'smooth'});
+        }
+        
+        // Функция для переключения уроков внутри раздела
+        function showLesson(sectionId, lessonNumber) {
+            // Скрываем все уроки в текущем разделе
+            const section = document.getElementById(sectionId + '-section');
+            section.querySelectorAll('.lesson').forEach(lesson => {
+                lesson.classList.remove('active');
+            });
+            
+            // Убираем активность у всех элементов навигации
+            section.querySelectorAll('.lesson-nav-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Показываем выбранный урок
+            document.getElementById(sectionId + '-lesson-' + lessonNumber).classList.add('active');
+            
+            // Активируем соответствующий элемент навигации
+            const navItem = section.querySelector(`.lesson-nav-item[onclick="showLesson('${sectionId}', ${lessonNumber})"]`);
+            if (navItem) {
+                navItem.classList.add('active');
+            }
+        }
+        
+        // Функция для старта теста (из test.html)
+        function startTest(testId) {
+            // Сохраняем выбранный тест в localStorage
+            localStorage.setItem('selectedTest', testId);
+            // Перенаправляем на страницу тестов
+            window.location.href = 'test.html';
+        }
+        
+        // При загрузке страницы показываем первый раздел и первый урок
+        document.addEventListener('DOMContentLoaded', function() {
+            showSection('coding');
+        });
+
+// Функция для обновления навигации между разделами
+function updateSectionNavigation(currentSection) {
+    const sections = ['coding', 'systems', 'logic'];
+    const sectionTitles = {
+        'coding': 'Кодирование информации',
+        'systems': 'Системы счисления', 
+        'logic': 'Логика в информатике'
+    };
+    
+    const currentIndex = sections.indexOf(currentSection);
+    const prevSection = sections[currentIndex - 1];
+    const nextSection = sections[currentIndex + 1];
+    
+    // Скрываем все элементы навигации
+    document.getElementById('prev-section-link').style.display = 'none';
+    document.getElementById('next-section-link').style.display = 'none';
+    document.getElementById('first-section-placeholder').style.display = 'none';
+    document.getElementById('last-section-placeholder').style.display = 'none';
+    
+    // Обработка левой кнопки (предыдущий раздел или заглушка)
+    if (prevSection) {
+        // Есть предыдущий раздел - показываем его
+        const prevLink = document.getElementById('prev-section-link');
+        prevLink.style.display = 'flex';
+        document.getElementById('prev-section-title').textContent = sectionTitles[prevSection];
+        
+        // Удаляем старый обработчик и добавляем новый
+        prevLink.onclick = null;
+        prevLink.onclick = function() {
+            showSection(prevSection);
+            updateSectionNavigation(prevSection);
+        };
+        prevLink.style.cursor = 'pointer';
+    } else {
+        // Нет предыдущего раздела - показываем заглушку "Начало учебника"
+        document.getElementById('first-section-placeholder').style.display = 'flex';
+        const firstPlaceholder = document.getElementById('first-section-placeholder');
+        firstPlaceholder.onclick = null;
+        firstPlaceholder.onclick = function() {
+            showSection('coding');
+            updateSectionNavigation('coding');
+        };
+        firstPlaceholder.style.cursor = 'pointer';
+    }
+    
+    // Обработка правой кнопки (следующий раздел или заглушка)
+    if (nextSection) {
+        // Есть следующий раздел - показываем его
+        const nextLink = document.getElementById('next-section-link');
+        nextLink.style.display = 'flex';
+        document.getElementById('next-section-title').textContent = sectionTitles[nextSection];
+        
+        // Удаляем старый обработчик и добавляем новый
+        nextLink.onclick = null;
+        nextLink.onclick = function() {
+            showSection(nextSection);
+            updateSectionNavigation(nextSection);
+        };
+        nextLink.style.cursor = 'pointer';
+    } else {
+        // Нет следующего раздела - показываем заглушку "Конец учебника"
+        document.getElementById('last-section-placeholder').style.display = 'flex';
+        const lastPlaceholder = document.getElementById('last-section-placeholder');
+        lastPlaceholder.onclick = null;
+        lastPlaceholder.onclick = function() {
+            showSection('logic');
+            updateSectionNavigation('logic');
+        };
+        lastPlaceholder.style.cursor = 'pointer';
+    }
+}
+
+    // Модифицируем функцию showSection для обновления навигации
+    const originalShowSection = showSection;
+    showSection = function(sectionId) {
+        originalShowSection(sectionId);
+        updateSectionNavigation(sectionId);
+    };
+
+    // Функция для обработки перехода с главной страницы
+    function handleNavigationFromIndex() {
+        const scrollToSection = localStorage.getItem('scrollToSection');
+        if (scrollToSection && ['coding', 'systems', 'logic'].includes(scrollToSection)) {
+            showSection(scrollToSection);
+            localStorage.removeItem('scrollToSection');
+        }
+    }
+
+    // Обновляем обработчик загрузки страницы
+    document.addEventListener('DOMContentLoaded', function() {
+        showSection('coding');
+        handleNavigationFromIndex();
+    });
+    </script>
+</body>
+</html>
